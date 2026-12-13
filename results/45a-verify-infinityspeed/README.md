@@ -4,7 +4,7 @@
 |---|---|
 | **Kind** | independent verification of someone else's record (not our bound) |
 | **Statement verified** | d̄({p + 2^k}) < 0.489355130049283: D. N. Giraudin's averaging lemma ([hexagon:2611.00570v1](https://hexagonmath.org/2611.00570v1), his own bound 0.489356157186869) applied by InfinitySpeed to our 35-prime base histogram with all odd primes below 10^6 |
-| **Our result** | confirmed twice: their atoms through our exact evaluator give S = 0.48935513004928224…; our own law of H (own sieve, orders, grid) gives S = 0.48935511642713151… |
+| **Our result** | confirmed. Our own law of H (own sieve, orders, grid) with our exact evaluator gives S = 0.48935511642713151… (re-run by `verify.sh --full`). In the replays note we also fed their own atoms (from their generator) through our evaluator: S = 0.48935513004928224…; that run is not part of this script |
 | **Date** | 13 Dec 2026 |
 | **Status** | reported to us as [fortunto2/romanoff-c45#1](https://github.com/fortunto2/romanoff-c45/issues/1); credited in the romanoff-c45 README and CITATION |
 | **Their original** | [InfinitySpeed/mathematical-results-2026-12-06 @ cdfbb47](https://github.com/InfinitySpeed/mathematical-results-2026-12-06/tree/cdfbb47227a2d7391900378d2e9a9f3fc0e83513/romanoff-density) |

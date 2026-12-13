@@ -19,7 +19,7 @@ every link still works. Other people's work is pinned by commit and sha256, neve
 
 | page | problem | value | priority | what `verify.sh` runs | folder |
 |---|---|---|---|---|---|
-| [5b](https://teorth.github.io/optimizationproblems/constants/5b.html) | Erdős #757, Sidon subsets of (4,5)-sets | f(25) = 15, f(27) = 16 | H. Turcotte first; Open Problems Lab also before us for f(25) | ~2 min: witnesses and the exact realisability test of all 4,568 + 562 final classes (the last stage; the enumerations took hours on rented machines) | [5b-erdos757-small-n](results/5b-erdos757-small-n/) |
+| [5b](https://teorth.github.io/optimizationproblems/constants/5b.html) | Erdős #757, Sidon subsets of (4,5)-sets | f(25) = 15, f(27) = 16 | H. Turcotte first for both; Open Problems Lab also before us for f(25) | ~2 min: witnesses and the exact realisability test of all 4,568 + 562 final classes (the last stage; the enumerations took hours on rented machines) | [5b-erdos757-small-n](results/5b-erdos757-small-n/) |
 
 ## Verifications of other people's results
 

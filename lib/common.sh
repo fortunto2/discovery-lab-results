@@ -32,6 +32,9 @@ need_upstream() {
   if [ "$head" != "$commit" ]; then
     echo "FAIL $path is at $head, this result pins $commit" >&2; exit 1
   fi
+  if [ -n "$(git -C "$ROOT/$path" status --porcelain --untracked-files=no)" ]; then
+    echo "FAIL $path has local changes to tracked files; reset it to the pinned commit" >&2; exit 1
+  fi
   echo "ok   $path @ ${commit:0:7}"
 }
 

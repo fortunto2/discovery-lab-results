@@ -17,7 +17,7 @@ expect "n=27 witness (Turcotte's C27)" "$(python3 -I "$R/n25/witness_check.py" "
 
 echo "== 2. final class lists of the enumerations (pinned)"
 expect "n=27 final.txt sha256 (562 classes, run without the max-flow filter)" "$(sha256_of "$R/n27/final.txt")" d8ce37701c86b226c4b204d7ff96b37c2e64545263414a4564ac97e5d5996a80
-expect "n=25 final.txt classes" "$(wc -l < "$R/n25/final.txt" | tr -d ' ')" 4568
+expect "n=25 final.txt sha256 (4,568 classes, identical in two runs)" "$(sha256_of "$R/n25/final.txt")" 03e64fc69fc602847c498baa6c334bbc15d940a595912fba99cbb732fe3b198c
 
 echo "== 3. no final class is realisable as a set of reals (exact test rt.cpp)"
 c++ -O3 -std=c++17 -o "$W/rt" "$ROOT/$U/code/n23/rt.cpp"
