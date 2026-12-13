@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use these results or checks, please cite the result's own DOI (see its folder) or this repository."
+title: "Discovery Lab: verified results"
+abstract: >-
+  Computer-assisted results on problems in Tao's optimization-constants table (Romanoff's constant,
+  Erdős problem #757) and independent verifications of other authors' records on the same pages
+  (Romanoff's constant upper and lower side, Erdős #757 Lean proofs, diagonal Ramsey). Each result has
+  a README with its inputs and a one-command verify script; our original repositories are pinned as
+  git submodules at the tags the table cites.
+type: software
+authors:
+  - family-names: "Salavatov"
+    given-names: "Rustam"
+    orcid: "https://orcid.org/0009-0002-1620-1897"
+    alias: "fortunto2"
+    affiliation: "SuperDuperAI Corp. (PBC), USA"
+keywords:
+  - computer-assisted proof
+  - independent verification
+  - Romanoff's theorem
+  - Erdős problems
+  - Sidon sets
+license: MIT
+repository-code: "https://github.com/fortunto2/discovery-lab-results"
+url: "https://teorth.github.io/optimizationproblems/"
+date-released: 2026-12-14
+version: 1.0.0

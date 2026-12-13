@@ -1,0 +1,8 @@
+[submodule "upstream/romanoff-c45"]
+	path = upstream/romanoff-c45
+	url = https://github.com/fortunto2/romanoff-c45
+	shallow = true
+[submodule "upstream/erdos-757-sidon45"]
+	path = upstream/erdos-757-sidon45
+	url = https://github.com/fortunto2/erdos-757-sidon45
+	shallow = true
