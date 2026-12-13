@@ -3,7 +3,7 @@
 # Quick mode (default, minutes): both witnesses, sha256 of the final class lists, the realisability test on every
 # final class at n = 25 and n = 27, and the comparison with Turcotte's L023 classes. The enumerations themselves
 # (hours on 64-80 threads, nauty) are rerun with the commands in the original README; see "Verify" in README.md.
-# Needs: python3, a C++17 compiler, uv (networkx for step 4).
+# Needs: python3, a C++17 compiler, uv (step 4 downloads networkx, so it needs network access).
 source "$(dirname "$0")/../../lib/common.sh"
 U=upstream/erdos-757-sidon45
 need_upstream $U 7339c782bf16837263c75c2bab241f63c5e56a5d

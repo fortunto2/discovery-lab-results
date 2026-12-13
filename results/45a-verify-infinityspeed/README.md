@@ -8,7 +8,7 @@
 | **Date** | 13 Dec 2026 |
 | **Status** | reported to us as [fortunto2/romanoff-c45#1](https://github.com/fortunto2/romanoff-c45/issues/1); credited in the romanoff-c45 README and CITATION |
 | **Their original** | [InfinitySpeed/mathematical-results-2026-12-06 @ cdfbb47](https://github.com/InfinitySpeed/mathematical-results-2026-12-06/tree/cdfbb47227a2d7391900378d2e9a9f3fc0e83513/romanoff-density) |
-| **Our check code** | `anc/infinityspeed/` in the replays note's `anc.zip`, [10.5281/zenodo.25156945](https://doi.org/10.5281/zenodo.25156945) (sha256 `be73f20b…a871`), section 5 |
+| **Our check code** | `anc/infinityspeed/` in the replays note's `anc.zip`, [10.5281/zenodo.25142023](https://doi.org/10.5281/zenodo.25142023) (all versions; v2 = 25156945) (sha256 `be73f20b…a871`), section 5 |
 
 ## Verify
 

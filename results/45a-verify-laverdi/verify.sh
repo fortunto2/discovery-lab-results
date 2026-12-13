@@ -5,6 +5,7 @@ source "$(dirname "$0")/../../lib/common.sh"
 U=upstream/romanoff-c45
 need_upstream $U bd9add2d05a32980e1ed085638e56b77d14b97b8
 need python3 cargo curl
+python3 -c "import numpy" 2>/dev/null || { echo "missing: numpy (brute.py)" >&2; exit 2; }
 W="$ROOT/work/45a-verify-laverdi"; mkdir -p "$W"
 K="$ROOT/$U/checks/laverdi-r8"
 

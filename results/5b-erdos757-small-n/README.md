@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Kind** | independent verification (H. Turcotte computed both first, 27 Oct 2026; Open Problems Lab also reported f(25) = 15) |
+| **Kind** | independent verification. H. Turcotte was first: f(25) = 15 on 27 Oct 2026 (L023), f(27) = 16 via his certificate L016; Open Problems Lab also reported f(25) = 15 before us |
 | **Statement** | f(n) = the least size of a largest Sidon subset over all (4,5)-sets of n reals. f(25) = 15 and f(27) = 16, so no (4,5)-set with at most 27 points has Sidon ratio below 4/7 |
 | **Date** | f(25): 4 Dec 2026 (v1.3.0); f(27): 6 Dec 2026 (v1.5.0) |
 | **Status on Tao's page** | [5b](https://teorth.github.io/optimizationproblems/constants/5b.html) cites these as [S2026b], [S2026c]: PRs [#557](https://github.com/teorth/optimizationproblems/pull/557), [#570](https://github.com/teorth/optimizationproblems/pull/570) (credit to Turcotte), both merged |
@@ -39,7 +39,11 @@ Needs python3, a C++17 compiler and uv. The enumerations themselves took about 8
 | Ma–Tang Lemma 2.4 (m_k ≤ k − 2), used by every enumeration level | Ma–Tang, arXiv 2602.23282 | trusted, unchecked (published proof, not formalised) |
 | Turcotte's witness C27 | Turcotte, certificate L016 | rechecked here: (4,5) and h = 16 by exact branch and bound |
 | Turcotte's L023 classes X_0..X_5 | Turcotte, unmerged branch of hturcotte1/Erdos-757 | compared class by class (isomorphism), quick mode step 4 |
+| Henning–Yeo, 17τ ≤ 5n + 3m (Graphs and Combinatorics 37, 2021): fixes the edge range m and the degree cap of each run | published | trusted, unchecked |
+| Ma–Tang Lemma 2.3 (largest Sidon subset = independence number of the relation hypergraph) | Ma–Tang, arXiv 2602.23282 | trusted, unchecked |
 | nauty (canonical labelling) | B. McKay, nauty 2.8 | trusted, unchecked |
+| FLINT (second realisability check, exact nullspaces) | FLINT library | trusted, unchecked; agrees with rt.cpp on every class it ran |
+| the EinsteinArena verifier (used for the n = 16 realisations) | the platform's public verifier | trusted, unchecked |
 
 ## Not covered
 

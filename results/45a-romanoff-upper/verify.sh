@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# C45 < 0.48926165 (ours). Quick mode (default, ~2 min): stored histograms, known answers, brute force of the lemma,
+# C45 < 0.48926165 (ours). Quick mode (default, ~1 min with the cargo build): stored histograms, known answers, brute force of the lemma,
 # exact sum of the certified parts. --full (~1 h, one core, 45 MB download): re-evaluates the 400-unit bound.
 # Needs: python3 3.10+ (standard library), cargo (Rust), curl.
 source "$(dirname "$0")/../../lib/common.sh"
@@ -30,7 +30,9 @@ S=$(python3 -I - "$C/certs/c45-51-profile/result.json" <<'PY'
 import json, sys
 from fractions import Fraction as F
 d = json.load(open(sys.argv[1]))
-s = F(d["runs"]["vec_400"]["S_exact_of_parts"])
+r = d["runs"]["vec_400"]
+s = F(1, 2) - F(r["a"]) / 2 + F(r["b"])          # the parts are binary floats, exact as Fractions
+assert s == F(r["S_exact_of_parts"]), s
 assert s == F(141020067608644857, 2**58), s
 assert s < F(48926165, 10**8)
 print(f"{float(s):.14f}")
@@ -44,7 +46,7 @@ if [ "${1:-}" = "--full" ]; then
         022fa527dc14e170cf1e1148496ca150962797d0390f0ac7608ad5b02bf7d224 "$W/pcells.bin"
   P="$C/certs/c45-51-profile"
   gunzip -c "$P/atoms_rest400_17.txt.gz" > "$W/atoms_rest400_17.txt"
-  # The original README passes kappa.txt as a file name; profconv job takes the value (its first line).
+  # profconv job takes kappa as a value (first line of kappa.txt); the v1.2.0 README passed the file name, fixed on main in 06368f8.
   (cd "$W" && "$PROFCONV" job pcells.bin 0 1088673 "$P/vec_400.txt" atoms_rest400_17.txt "$(head -1 "$P/kappa.txt")" 12 8 > parts.json)
   S2=$(python3 -I -c "import json;from fractions import Fraction as F;d=json.load(open('$W/parts.json'));s=F(1,2)-F(d['a'])/2+F(d['b']);print(f'{float(s):.14f}', s<F(48926165,10**8))")
   expect "S re-evaluated" "$S2" "0.48926164372911 True"

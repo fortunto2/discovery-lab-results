@@ -9,7 +9,7 @@
 | **Date** | 13 Dec 2026 |
 | **Status on Tao's page** | [17a](https://teorth.github.io/optimizationproblems/constants/17a.html), 3.7589* [Iqb2026q] ([PR #749](https://github.com/teorth/optimizationproblems/pull/749), merged); our replay [commented there](https://github.com/teorth/optimizationproblems/pull/749#issuecomment-7674076752) |
 | **Their original** | [abdulrahimiqbal/verified-world-records @ a695c31](https://github.com/abdulrahimiqbal/verified-world-records/tree/a695c319b510efe2c93ae01a31a8d2c41b2223ea/examples/ramsey_17a_asymmetric), on [snorin239/RamseyLean @ 90e87da](https://github.com/snorin239/RamseyLean/tree/90e87da214701dd6eb3d56a2c7121839d8269d14) |
-| **Our replay** | [erdos-757-sidon45 `replay/iqbal-17a`](https://github.com/fortunto2/erdos-757-sidon45/tree/7339c782bf16837263c75c2bab241f63c5e56a5d/replay/iqbal-17a) (v1.9.0); replays note [10.5281/zenodo.25156945](https://doi.org/10.5281/zenodo.25156945), section 4 |
+| **Our replay** | [erdos-757-sidon45 `replay/iqbal-17a`](https://github.com/fortunto2/erdos-757-sidon45/tree/7339c782bf16837263c75c2bab241f63c5e56a5d/replay/iqbal-17a) (v1.9.0); replays note [10.5281/zenodo.25142023](https://doi.org/10.5281/zenodo.25142023) (all versions; v2 = 25156945), section 4 |
 
 ## Verify
 

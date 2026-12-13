@@ -9,7 +9,7 @@
 | **Status** | LaVerdi accepted it and added an "Independent Verification" section to his README; posted as [issue alexanderlvdi/verified-results#1](https://github.com/alexanderlvdi/verified-results/issues/1) and on [Tao PR #579](https://github.com/teorth/optimizationproblems/pull/579) |
 | **Their original** | [alexanderlvdi/verified-results @ fbfaaf3b](https://github.com/alexanderlvdi/verified-results/tree/fbfaaf3b7cd3bfb419db6e7885b531a00d528b8b/23-romanoff-constant-c45), `cert_r8.json` sha256 `23a0494df7889f1dc5489b0f7811761959503c18a2ea07d10503ccc79d4bad26` |
 | **Our check code** | [fortunto2/romanoff-c45 `checks/laverdi-r8`](https://github.com/fortunto2/romanoff-c45/tree/693e395/checks/laverdi-r8) (in submodule `upstream/romanoff-c45` @ v1.2.0) |
-| **Write-up** | replays note, [10.5281/zenodo.25156945](https://doi.org/10.5281/zenodo.25156945), section 5 |
+| **Write-up** | replays note, [10.5281/zenodo.25142023](https://doi.org/10.5281/zenodo.25142023) (all versions; v2 = 25156945), section 5 |
 
 ## Verify
 

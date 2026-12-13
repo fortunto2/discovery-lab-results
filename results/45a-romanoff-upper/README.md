@@ -13,7 +13,8 @@
 ## What it is
 
 Erdős' covering-obstruction inequality over a 51-prime base (24-prime exact histogram, T₀ = 65520, 27 cluster
-primes) plus the 17,792 averaged units of LaVerdi's certificate. Giraudin's Lemma 2 averages every unit over its
+primes) plus 17,792 averaged units: those of LaVerdi's certificate, our cluster {23, 89}, and his 9 base primes
+outside our 51 taken as fractional units. Giraudin's Lemma 2 averages every unit over its
 free shift (Jensen). Here, for a unit of order D with gcd(D, 4) > 1, the shift is kept exact mod 4 against the base
 survivors' law by r mod 4, which is far from uniform; averaging the residue class afterwards gives back Lemma 2, so
 the change never loses. The 400 units with the largest mod-4 contrast are used this way, the rest as Jensen atoms.
@@ -36,7 +37,8 @@ against sha256 `022fa527…d224` before use.
 | input | source | how we checked it |
 |---|---|---|
 | 51-prime base histogram (56,798 bins, sha256 `67943dd5…7b6f`) | ours, `certs/c45-51` | rebuilt from the residue conditions by `upstream/romanoff-c45/verify.sh cert-51.json` (~17 min); quick mode checks the stored copy against its certificate |
-| the units (clusters, coupled primes, fractional units, mixed-order groups) | A. LaVerdi, `cert_r8.json` @ `fbfaaf3b`, sha256 `23a0494d…ad26` | independently recomputed by our own code: [45a-verify-laverdi](../45a-verify-laverdi/) |
+| the units (clusters, coupled primes, fractional units, mixed-order groups) | A. LaVerdi, `cert_r8.json` @ `fbfaaf3b`, sha256 `23a0494d…ad26` | his certificate on his 35-prime base was checked by our own code ([45a-verify-laverdi](../45a-verify-laverdi/)); the units are rebuilt from it here by our `profile/units51.py` (own orders and tables), not by a second independent code |
+| the cluster {23, 89} and the 9 extra fractional units | ours | same unit construction, covered by the brute-force checks of the lemma; no second independent code |
 | Giraudin's Lemma 2 (averaging) | D. N. Giraudin, [hexagon:2611.00570v1](https://hexagonmath.org/2611.00570v1) | brute force against the definition on small configurations (`profile/brute_profile.py`, run by quick mode; `checks/laverdi-r8/brute.py`) |
 | the exact-profile refinement | ours | brute force, 60 cases, exact ≤ profile ≤ Jensen (quick mode); end-to-end small base (`profile/e2e_small.py`) |
 | log 2 | rational lower bound 2 Σ_{j<40} 1/((2j+1)·3^(2j+1)) | own code, exact |
@@ -52,7 +54,8 @@ bound by the merge argument.
 
 0.489520050199154 (51 primes) → 0.489507858991149 (52) → 0.489481743486002 (54, [S2026], in Tao's table 1 Dec 2026)
 → 0.489439341500339 (60, [PR #551](https://github.com/teorth/optimizationproblems/pull/551), v1.1.0) → 0.48926165 (v1.2.0).
-Between v1.1.0 and v1.2.0 the record moved to Giraudin, InfinitySpeed and LaVerdi; see
+Between v1.1.0 and v1.2.0 lower bounds were posted by D. N. Giraudin (0.489356157186869), InfinitySpeed
+(0.489355130049283) and A. LaVerdi (0.48935468, in Tao's table on 7 Dec); see
 [45a-verify-infinityspeed](../45a-verify-infinityspeed/) and [45a-verify-laverdi](../45a-verify-laverdi/).
 
 [LaV2026]: https://github.com/alexanderlvdi/verified-results/tree/fbfaaf3b7cd3bfb419db6e7885b531a00d528b8b/23-romanoff-constant-c45

@@ -1,13 +1,12 @@
 #!/usr/bin/env bash
 # Romanoff's constant, lower side: data of Tomar (hexagon:2611.00472v2) and Giraudin (hexagon:2611.00515v1).
 # This script pins and checks the inputs our replay used (sha256 of Giraudin's four data files).
-# Our evaluator of Tomar's Proposition 4.2 is not released yet (see README), so the bounds themselves
-# are reported, not recomputed here. Needs: curl, unzip, python3.
+# The bounds are reported from the replays note, not recomputed here. Needs: curl, unzip, python3.
 source "$(dirname "$0")/../../lib/common.sh"
 need curl unzip python3
 W="$ROOT/work/45a-lower-verify-tomar-giraudin"; mkdir -p "$W"
-[ -s "$W/gir.zip" ] || curl -sfL -o "$W/gir.zip" https://hexagonmath.org/src/2611.00515v1
-[ -s "$W/tomar.zip" ] || curl -sfL -o "$W/tomar.zip" https://hexagonmath.org/src/2611.00472v2
+fetch https://hexagonmath.org/src/2611.00515v1 268fb39db66af7b4ce359f51ff82a43520dbed6428a3e97f99249b221860aefa "$W/gir.zip"
+fetch https://hexagonmath.org/src/2611.00472v2 6ccdee3021be7d189cc8cf99831396f4b60b2521d9c226dcf065b13d5764ab40 "$W/tomar.zip"
 unzip -oq "$W/gir.zip" -d "$W/giraudin"; unzip -oq "$W/tomar.zip" -d "$W/tomar"
 A="$W/giraudin/anc"
 expect "cert_E_27720.json"         "$(sha256_of "$A/cert_E_27720.json")"         17cd516984764a563129e6163e44804e2c416726993914f29a2c3354767c0d1d

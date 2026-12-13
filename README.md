@@ -2,33 +2,38 @@
 
 Computer-assisted results on open problems in Tao's [optimization-constants table](https://teorth.github.io/optimizationproblems/),
 and independent verifications of other people's records on the same pages. Every folder states one result, says where
-it stands on Tao's page, lists the inputs it rests on and how each was checked, and replays the check with one
-command.
+it stands on Tao's page, lists the inputs it rests on and how each was checked, and has one command that re-runs
+what can be re-run; the table says how deep each one goes.
 
 The code and data of our results live in their original repositories, where Tao's pages, the DOIs and the pull
 requests point. This repository pins them as git submodules at the exact tags those pages cite, so nothing moved and
 every link still works. Other people's work is pinned by commit and sha256, never copied.
 
-## Results
+## Our result
 
-| page | problem | value | kind | checked by | folder |
+| page | problem | value | kind | what `verify.sh` runs | folder |
 |---|---|---|---|---|---|
-| [45a](https://teorth.github.io/optimizationproblems/constants/45a.html) | Romanoff's constant, upper density of {p + 2^k} | **C₄₅ < 0.48926165** | record, ours (in Tao's table, PR #785) | exact rational sum of the certified parts; stored-histogram verifier; brute force of the lemma | [45a-romanoff-upper](results/45a-romanoff-upper/) |
-| [5b](https://teorth.github.io/optimizationproblems/constants/5b.html) | Erdős #757, Sidon subsets of (4,5)-sets | **f(25) = 15, f(27) = 16** | independent verification, ours (H. Turcotte first) | witnesses; exact realisability test of all 4,568 + 562 final classes | [5b-erdos757-small-n](results/5b-erdos757-small-n/) |
+| [45a](https://teorth.github.io/optimizationproblems/constants/45a.html) | Romanoff's constant, upper density of {p + 2^k} | **C₄₅ < 0.48926165** | record, ours (in Tao's table, PR #785) | quick (~1 min): stored certificates, known answer, brute force of the lemma, exact sum of the parts; `--full` (~1 h): re-evaluates the bound | [45a-romanoff-upper](results/45a-romanoff-upper/) |
+
+## Our independent computations of values others found first
+
+| page | problem | value | priority | what `verify.sh` runs | folder |
+|---|---|---|---|---|---|
+| [5b](https://teorth.github.io/optimizationproblems/constants/5b.html) | Erdős #757, Sidon subsets of (4,5)-sets | f(25) = 15, f(27) = 16 | H. Turcotte first; Open Problems Lab also before us for f(25) | ~2 min: witnesses and the exact realisability test of all 4,568 + 562 final classes (the last stage; the enumerations took hours on rented machines) | [5b-erdos757-small-n](results/5b-erdos757-small-n/) |
 
 ## Verifications of other people's results
 
 These are their results, not ours. We re-ran or recomputed them with our own tools and report what passed and what
 was not covered.
 
-| page | result (author) | our verdict | how | folder |
+| page | result (author) | our verdict | what `verify.sh` runs | folder |
 |---|---|---|---|---|
-| 45a | C₄₅ < 0.48935468 (A. LaVerdi) | valid; S ≤ 0.48935465445623648 | own sieve, orders, unit laws, Rust convolution, exact sum | [45a-verify-laverdi](results/45a-verify-laverdi/) |
-| 45a | C₄₅ < 0.489355130049283 (InfinitySpeed, on D. N. Giraudin's lemma) | confirmed; own S = 0.48935511642713151 | own law of H, exact evaluator, brute force of the lemma | [45a-verify-infinityspeed](results/45a-verify-infinityspeed/) |
-| 45a (lower side) | d ≥ 0.110825 (T. S. Tomar), d ≥ 0.11096505 (D. N. Giraudin) | arithmetic reproduced; input R₀ < 1.93656 false (L. Eriksson) | own evaluator of Tomar's Prop. 4.2; data pinned by sha256 | [45a-lower-verify-tomar-giraudin](results/45a-lower-verify-tomar-giraudin/) |
-| 5b | C_5b ≥ 7/13, Lean (R. Iqbal) | passes | build, axioms, `leanchecker`, second kernel `nanoda_bin` | [5b-verify-iqbal-7-13](results/5b-verify-iqbal-7-13/) |
-| 5b | C_5b ≥ 8/15, Lean (A. Ouahchi) | passes | build, axioms, `leanchecker`, second kernel `nanoda_bin` | [5b-verify-ouahchi-8-15](results/5b-verify-ouahchi-8-15/) |
-| [17a](https://teorth.github.io/optimizationproblems/constants/17a.html) | C₁₇ ≤ 3.7589, diagonal Ramsey (R. Iqbal) | passes, gap stated | checksums, own endpoint, both exact verifiers, Lean build, `leanchecker` | [17a-verify-iqbal-ramsey](results/17a-verify-iqbal-ramsey/) |
+| 45a | C₄₅ < 0.48935468 (A. LaVerdi) | valid; S ≤ 0.48935465445623648 | ~4 min: own sieve, orders, unit laws, Rust convolution, exact sum | [45a-verify-laverdi](results/45a-verify-laverdi/) |
+| 45a | C₄₅ < 0.489355130049283 (InfinitySpeed, on D. N. Giraudin's lemma) | confirmed; own S = 0.48935511642713151 | seconds: known answer, brute force of the lemma; `--full`: own law of H over all primes < 10^6 | [45a-verify-infinityspeed](results/45a-verify-infinityspeed/) |
+| 45a (lower side) | d ≥ 0.110825 (T. S. Tomar), d ≥ 0.11096505 (D. N. Giraudin) | arithmetic reproduced by our own evaluator (numbers in the replays note); their input R₀ < 1.93656 is false (L. Eriksson) | data only: both sources and four data files pinned by sha256 | [45a-lower-verify-tomar-giraudin](results/45a-lower-verify-tomar-giraudin/) |
+| 5b | C_5b ≥ 7/13, Lean (R. Iqbal) | passes | Lean build, axioms, `leanchecker`, second kernel `nanoda_bin`; verdicts compared with the published log | [5b-verify-iqbal-7-13](results/5b-verify-iqbal-7-13/) |
+| 5b | C_5b ≥ 8/15, Lean (A. Ouahchi) | passes | same as above | [5b-verify-ouahchi-8-15](results/5b-verify-ouahchi-8-15/) |
+| [17a](https://teorth.github.io/optimizationproblems/constants/17a.html) | C₁₇ ≤ 3.7589, diagonal Ramsey (R. Iqbal) | passes, with a gap: Lean proves the reduction only; the instance rests on his C and Python exact verifiers | ~2 h: checksums, own endpoint, both verifiers, Lean build, `leanchecker` | [17a-verify-iqbal-ramsey](results/17a-verify-iqbal-ramsey/) |
 
 ## Run a check
 
@@ -57,13 +62,13 @@ Bumping a submodule is a new version of the results that use it, noted in those 
 
 - Erdős #757 at small n: preprint [10.5281/zenodo.25139833](https://doi.org/10.5281/zenodo.25139833), [hexagon:2612.01492v1](https://hexagonmath.org/2612.01492v1); code [10.5281/zenodo.23494596](https://doi.org/10.5281/zenodo.23494596).
 - Romanoff's constant certificates: [10.5281/zenodo.24796676](https://doi.org/10.5281/zenodo.24796676).
-- Six independent replays of recent machine-assisted bounds (the verifications above): [10.5281/zenodo.25156945](https://doi.org/10.5281/zenodo.25156945).
+- Six independent replays of recent machine-assisted bounds (the verifications above): [10.5281/zenodo.25142023](https://doi.org/10.5281/zenodo.25142023) (all versions; v2 = 25156945).
 - `duper`, our open-source scheduler for splitting a computation across machines: [fortunto2/superdupercomputer](https://github.com/fortunto2/superdupercomputer), [10.5281/zenodo.25141248](https://doi.org/10.5281/zenodo.25141248).
 
 ## AI use
 
-Found, checked and written with Claude (Anthropic) agents under Rustam Salavatov's direction. Every claim here is
-backed by a script a reader can run, and every input we did not compute is listed with how it was checked.
+Found, checked and written with Claude (Anthropic) agents under Rustam Salavatov's direction. Every result here comes
+with a script a reader can run, and every input we did not compute is listed with how it was checked.
 
 ## License and citation
 
