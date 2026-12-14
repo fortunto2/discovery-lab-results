@@ -30,7 +30,7 @@ results/49a-verify-fultz/verify.sh     # cargo test --release, then check --q 1.
 ```
 
 Or by hand in this folder: `cargo test --release` and `cargo run --release -- check --q 1.570435863839853`. The check
-takes about 3 s on an Apple M5 laptop, compilation excluded.
+takes about 3 s on one commodity macOS machine (10 threads), compilation excluded.
 
 ## Inputs
 
