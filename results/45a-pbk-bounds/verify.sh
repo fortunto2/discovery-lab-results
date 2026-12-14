@@ -1,29 +1,15 @@
 #!/usr/bin/env bash
-# shellcheck source-path=SCRIPTDIR
 set -euo pipefail
-# shellcheck disable=SC1091
-source "$(dirname "$0")/../../lib/common.sh"
-U=upstream/romanoff-c45-v1.4.0
-need_upstream "$U" 4fc216bb5f85ec62a382ce26aa85c7b166eedfad
-need python3 cargo g++ shasum
-
-venv="$ROOT/work/pbk-venv"
-if [[ ! -x "$venv/bin/python3" ]]; then
-  python3 -m venv "$venv"
-fi
-export PATH="$venv/bin:$PATH"
-packages=(sympy==1.14.0 numpy==2.5.4 mpmath==1.3.0)
-if ! python3 -m pip install "${packages[@]}"; then
-  echo "FAIL could not install ${packages[*]} in $venv" >&2
-  exit 1
-fi
-
-# Upstream verify.sh runs unmodified; its Cargo builds leave untracked target/ dirs in the submodule.
-cd "$ROOT/$U"
-
-# Upstream checks pbk-expected.json but also exits zero for a partial UPPER_BASES run.
-log=$(mktemp)
-trap 'rm -f "$log"' EXIT
-./certs/pbk/verify.sh "$@" | tee "$log"
-expect "all five bases" "$(tail -n 1 "$log")" "ALL CHECKS PASSED"
-finish
+here=$(cd "$(dirname "$0")" && pwd -P)
+source "$here/../../lib/common.sh"
+v1=upstream/romanoff-c45-v1.4.0
+v2=upstream/romanoff-c45-v1.5.0
+trap 'echo "FAIL 45a-pbk-bounds" >&2' ERR
+need_upstream "$v1" 4fc216bb5f85ec62a382ce26aa85c7b166eedfad
+need_upstream "$v2" 1a5d3fac15db61449dbb45ea225d15bb2a6e6b3b
+need rustc /usr/bin/time
+unset UPPER_BASES
+bash "$here/verify-v1.sh" "$@"
+export PATH="$ROOT/work/pbk-venv/bin:$PATH"
+bash "$ROOT/$v2/certs/pbk-v2/rs/replay.sh" "$ROOT/$v1"
+echo "PASS 45a-pbk-bounds v1.4.0 and v1.5.0"

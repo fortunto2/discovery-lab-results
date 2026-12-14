@@ -14,3 +14,7 @@
 	path = upstream/romanoff-c45-v1.4.0
 	url = https://github.com/fortunto2/romanoff-c45
 	shallow = true
+[submodule "upstream/romanoff-c45-v1.5.0"]
+	path = upstream/romanoff-c45-v1.5.0
+	url = https://github.com/fortunto2/romanoff-c45
+	shallow = true
