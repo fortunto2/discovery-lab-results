@@ -17,6 +17,7 @@ checked by sha256 (the upstream repositories keep a few short extracts, each mar
 |---|---|---|---|---|---|
 | [45a](https://teorth.github.io/optimizationproblems/constants/45a.html) | Romanoff's constant, upper density of {p + 2^k} | **C₄₅ < 0.48926165** | record, ours (in Tao's table as 0.48926165*, PR #785; the asterisk is Tao's mark) | quick (~1 min): stored certificates, known answer, brute force of the lemma, exact sum of the parts; `--full` (~1 h): re-evaluates the bound | [45a-romanoff-upper](results/45a-romanoff-upper/) |
 | [45a](https://teorth.github.io/optimizationproblems/constants/45a.html) | Romanoff's constant, Lean formalization of the reduction chain (single-prime units) | **0.4925** formally, weaker than the known 0.490941; the 0.48926165 evaluation is not formalized | ours; Palomar preflight PASS, not yet registered | ~10 min on Linux with `bwrap`: Lean build, source scan, axioms of all 472 project declarations, Comparator (con-ron, nanoda); elsewhere exits 3 (PARTIAL) | [45a-romanoff-profile-lean](results/45a-romanoff-profile-lean/) |
+| [45a](https://teorth.github.io/optimizationproblems/constants/45a.html) (variant) | Density of p + bᵏ, b = 3, 5, 6, 7, 10 | upper bounds below LaVerdi (2026) for all five bases; lower bounds above Planitzer (2015) for b = 3, 5, 6, 7 | ours; not listed on Tao's page | ~33 min: certificates, exact lower fractions, R0 enclosures, upper bounds for all five bases (`--full` rebuilds the histograms) | [45a-pbk-bounds](results/45a-pbk-bounds/) |
 
 ## Our data
 
