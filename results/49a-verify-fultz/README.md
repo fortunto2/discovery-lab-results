@@ -6,7 +6,7 @@
 | **Result rechecked** | M. Fultz, [FultzC492026]: the 3-sunflower-free capacity satisfies C₄₉ > 1.570435863839853*, from a 26-point block of 105,486 sets extending G. Du's block [DuC492026] |
 | **Our result** | reproduces 105,486 distinct sets, Sperner and strongly 3-sunflower-free; port counts (16010, 26421, 26421, 36634); a two-copy join count of 5,350,973,410 (from the port counts) with no nonconstant equal-intersection triple; ρ(M)^{1/24} = 1.570435863839853484823470704518… > 1.570435863839853 exactly |
 | **Date** | 14 Dec 2026 |
-| **Status on Tao's page** | [49a](https://teorth.github.io/optimizationproblems/constants/49a.html) row [FultzC492026] (PR #758, merged), asterisk kept: this check is agent-run and not offered toward clearing it |
+| **Status on Tao's page** | [49a](https://teorth.github.io/optimizationproblems/constants/49a.html) row [FultzC492026] (PR #758, merged), asterisk kept: this check is agent-run and not offered toward clearing it. Our recheck is cited on the page as [Sal2026r] ([PR #797](https://github.com/teorth/optimizationproblems/pull/797), merged 14 Dec 2026, merge commit `71cd594`) |
 | **Their original** | [fitchmultz/c49a-sunflower-capacity @ 313ca12](https://github.com/fitchmultz/c49a-sunflower-capacity/tree/313ca1236facb932f250767ff0053792955f41f3) (`verify_uncompressed.py`); Du's block at [math-optimization-problems/c49a-sunflower-capacity @ b5b9c627](https://github.com/math-optimization-problems/c49a-sunflower-capacity/tree/b5b9c627d75096ccbfd5288ec94977cd78437add) |
 | **Licence** | CC BY-NC-SA 4.0 (this folder only), as an adaptation of Fultz's repository; full text in `LICENSE` |
 
