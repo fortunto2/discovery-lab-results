@@ -6,3 +6,7 @@
 	path = upstream/erdos-757-sidon45
 	url = https://github.com/fortunto2/erdos-757-sidon45
 	shallow = true
+[submodule "upstream/romanoff-profile-lean"]
+	path = upstream/romanoff-profile-lean
+	url = https://github.com/fortunto2/romanoff-profile-lean
+	shallow = true
