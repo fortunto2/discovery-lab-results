@@ -1,0 +1,25 @@
+[package]
+name = "sunflower-49a-replay"
+version = "0.1.0"
+edition = "2021"
+description = "Rust port and checks of the 26-point block of [FultzC492026] (Tao's optimizationproblems, constant 49a)"
+license = "CC-BY-NC-SA-4.0"
+
+[lib]
+name = "sunflower"
+
+[dependencies]
+rayon = "1"
+num-bigint = "0.4"
+num-traits = "0.2"
+
+[profile.release]
+opt-level = 3
+codegen-units = 1
+lto = "thin"
+# a wrapped u64 count could print a false PASS on a custom input
+overflow-checks = true
+
+[[bin]]
+name = "sunflower"
+path = "src/main.rs"

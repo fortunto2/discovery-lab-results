@@ -36,6 +36,7 @@ was not covered.
 | 5b | C_5b ≥ 7/13, Lean (R. Iqbal) | passes | Lean build, axioms, `leanchecker`, second kernel `nanoda_bin`; verdicts compared with the published log | [5b-verify-iqbal-7-13](results/5b-verify-iqbal-7-13/) |
 | 5b | C_5b ≥ 8/15, Lean (A. Ouahchi) | passes | same as above | [5b-verify-ouahchi-8-15](results/5b-verify-ouahchi-8-15/) |
 | [17a](https://teorth.github.io/optimizationproblems/constants/17a.html) | C₁₇ ≤ 3.7589, diagonal Ramsey (R. Iqbal) | passes, with a gap: Lean proves the reduction only; the instance rests on his C and Python exact verifiers | ~2 h: checksums, own endpoint, both verifiers, Lean build, `leanchecker` | [17a-verify-iqbal-ramsey](results/17a-verify-iqbal-ramsey/) |
+| [49a](https://teorth.github.io/optimizationproblems/constants/49a.html) | C₄₉ > 1.570435863839853* (M. Fultz, extending G. Du) | reproduced; independent recheck (port): shares the verifier's algorithm, so it shows agreement; brute-force cross-checks added | ~1 min: `cargo test` (cross-checks, controls, Du's and Fultz's blocks), then the exact rate check | [49a-verify-fultz](results/49a-verify-fultz/) |
 
 ## Run a check
 
@@ -74,4 +75,4 @@ with a script a reader can run, and every input we did not compute is listed wit
 
 ## License and citation
 
-Code: MIT (`LICENSE`). Cite a result through its folder's DOI, or this repository through `CITATION.cff`.
+Code: MIT (`LICENSE`), except `results/49a-verify-fultz`, which is CC BY-NC-SA 4.0 as an adaptation of Fultz's code (its own `LICENSE`). Cite a result through its folder's DOI, or this repository through `CITATION.cff`.
