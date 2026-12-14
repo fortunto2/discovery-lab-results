@@ -18,6 +18,12 @@ checked by sha256 (the upstream repositories keep a few short extracts, each mar
 | [45a](https://teorth.github.io/optimizationproblems/constants/45a.html) | Romanoff's constant, upper density of {p + 2^k} | **C₄₅ < 0.48926165** | record, ours (in Tao's table as 0.48926165*, PR #785; the asterisk is Tao's mark) | quick (~1 min): stored certificates, known answer, brute force of the lemma, exact sum of the parts; `--full` (~1 h): re-evaluates the bound | [45a-romanoff-upper](results/45a-romanoff-upper/) |
 | [45a](https://teorth.github.io/optimizationproblems/constants/45a.html) | Romanoff's constant, Lean formalization of the reduction chain (single-prime units) | **0.4925** formally, weaker than the known 0.490941; the 0.48926165 evaluation is not formalized | ours; Palomar preflight PASS, not yet registered | ~10 min on Linux with `bwrap`: Lean build, source scan, axioms of all 472 project declarations, Comparator (con-ron, nanoda); elsewhere exits 3 (PARTIAL) | [45a-romanoff-profile-lean](results/45a-romanoff-profile-lean/) |
 
+## Our data
+
+| page | data | size | what `verify.sh` runs | folder |
+|---|---|---|---|---|
+| [5b](https://teorth.github.io/optimizationproblems/constants/5b.html) | Census of class C (linear, F7-free, sparse 3-graphs). 2,602,464 connected graphs with n ≤ 13, each with tau. | 10 MB, in this folder and on Zenodo ([10.5281/zenodo.25184124](https://doi.org/10.5281/zenodo.25184124)) | Quick (~1 min) verifies checksums and rechecks every graph with m ≤ 9 (class C, tau by brute force, nauty certificates). `--full` checks all graphs. When available, `genbg` checks completeness through n = 11 in quick mode and n = 13 with `--full`. | [5b-census-class-c](results/5b-census-class-c/) |
+
 ## Our independent computations of values others found first
 
 | page | problem | value | priority | what `verify.sh` runs | folder |
