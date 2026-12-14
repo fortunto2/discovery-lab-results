@@ -6,14 +6,16 @@ it stands on Tao's page, lists the inputs it rests on and how each was checked, 
 what can be re-run; the table says how deep each one goes.
 
 The code and data of our results live in their original repositories, where Tao's pages, the DOIs and the pull
-requests point. This repository pins them as git submodules at the exact tags those pages cite, so nothing moved and
-every link still works. Other people's work is pinned by commit and sha256, never copied.
+requests point. This repository pins them as git submodules (romanoff-c45 at v1.2.0, the certificate behind Tao's current 45a entry;
+erdos-757-sidon45 at v1.9.0, which contains every earlier release that Tao's 5b page cites), so nothing moved and every
+link still works. This repository copies no one's work: other people's files are fetched at a pinned commit or
+checked by sha256 (the upstream repositories keep a few short extracts, each marked with its source).
 
 ## Our result
 
 | page | problem | value | kind | what `verify.sh` runs | folder |
 |---|---|---|---|---|---|
-| [45a](https://teorth.github.io/optimizationproblems/constants/45a.html) | Romanoff's constant, upper density of {p + 2^k} | **C₄₅ < 0.48926165** | record, ours (in Tao's table, PR #785) | quick (~1 min): stored certificates, known answer, brute force of the lemma, exact sum of the parts; `--full` (~1 h): re-evaluates the bound | [45a-romanoff-upper](results/45a-romanoff-upper/) |
+| [45a](https://teorth.github.io/optimizationproblems/constants/45a.html) | Romanoff's constant, upper density of {p + 2^k} | **C₄₅ < 0.48926165** | record, ours (in Tao's table as 0.48926165*, PR #785; the asterisk is Tao's mark) | quick (~1 min): stored certificates, known answer, brute force of the lemma, exact sum of the parts; `--full` (~1 h): re-evaluates the bound | [45a-romanoff-upper](results/45a-romanoff-upper/) |
 
 ## Our independent computations of values others found first
 

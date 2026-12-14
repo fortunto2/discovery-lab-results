@@ -32,7 +32,8 @@ need_upstream() {
   if [ "$head" != "$commit" ]; then
     echo "FAIL $path is at $head, this result pins $commit" >&2; exit 1
   fi
-  if [ -n "$(git -C "$ROOT/$path" status --porcelain --untracked-files=no)" ]; then
+  local st; st=$(git -C "$ROOT/$path" status --porcelain --untracked-files=no) || { echo "FAIL git status in $path" >&2; exit 1; }
+  if [ -n "$st" ]; then
     echo "FAIL $path has local changes to tracked files; reset it to the pinned commit" >&2; exit 1
   fi
   echo "ok   $path @ ${commit:0:7}"
@@ -52,14 +53,16 @@ finish() {
 }
 
 # Re-run one of the replays stored in upstream/erdos-757-sidon45/replay/<name> from a copy under work/,
-# then compare its verdict lines (timings stripped) with the log published at the pinned tag.
+# then compare its verdict lines (timings stripped) with the log published at the pinned tag. Verdict lines are every
+# OK/PASS/REJECTED line, axiom report, type-checker count, and every sorry, native_decide, error and warning line, so a
+# new warning, a lost tamper test or an extra sorry changes the set and fails the check.
 run_sidon45_replay() {
   local name=$1 U=upstream/erdos-757-sidon45
   need_upstream $U 7339c782bf16837263c75c2bab241f63c5e56a5d
   local W="$ROOT/work/$name"; mkdir -p "$W"
-  rm -rf "$W/replay"; cp -R "$ROOT/$U/replay/$name" "$W/replay"
+  rm -rf "$W/replay" "$W/build"; cp -R "$ROOT/$U/replay/$name" "$W/replay"   # fresh tree every run
   "$W/replay/replay.sh" "$W/build"
-  verdicts() { grep -E ': OK|PASS|depends on axioms|Checked [0-9]+ declarations|^axioms:' "$1" | sed -E 's/ *\([0-9.]+ ?m?s[^)]*\)//g; s/ IN [0-9.]+ ?m?s/ IN _/' | sort -u; }
+  verdicts() { grep -E ': OK|PASS|REJECTED|depends on axioms|Checked [0-9]+ declarations|^axioms:|sorry|native_decide|[Ee]rror|^warning:' "$1" | sed -E 's/ *\([0-9.]+ ?m?s[^)]*\)//g; s/ IN [0-9.]+ ?m?s/ IN _/' | sort -u; }
   verdicts "$ROOT/$U/replay/$name/results/replay.log" > "$W/verdicts.published"
   verdicts "$W/replay/results/replay.log" > "$W/verdicts.now"
   if diff -u "$W/verdicts.published" "$W/verdicts.now"; then

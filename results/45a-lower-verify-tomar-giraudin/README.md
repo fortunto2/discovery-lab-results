@@ -25,9 +25,12 @@ checkers (neither of their checkers was executed). This folder does not recomput
 
 | input | source | status |
 |---|---|---|
-| R₀ < 1.93656 | Pintz, Acta Math. Hungar. 112 (2006), Lemma 2″, as quoted by Pintz–Tichy | **false** (Eriksson, 11 Dec 2026) |
+| R₀ < 1.93656 | Pintz, Acta Math. Hungar. 112 (2006), Lemma 2″, as quoted by Platt–Trudgian [PT15] | **false**, as reported by Eriksson (11 Dec 2026); his enclosure is external to this folder |
 | the per-class sieve constant 8, C₀ < 0.66016181584686958, bounds on log 2 | the papers, as stated | trusted, unchecked |
+| the prime number theorem in arithmetic progressions and Pintz's integer inequality, as used in Tomar's Proposition 4.2 | the papers | trusted, unchecked |
 | primality of the factors in the factorisation tables | Giraudin's data | tested with BPSW, not proved (Tomar's checker proves it) |
+| `cert_E_27720.json`, `partial_sums_0_822.json` | Giraudin's deposit | sha256 pinned; the partial sums equal ours integer for integer (replays note) |
+| `fac300_41e4cdd6.json`, `fac1200_fdb_af082adc.json` | Giraudin's deposit | sha256 pinned; used as input by our evaluator, factors BPSW-tested |
 
 ## Not covered
 

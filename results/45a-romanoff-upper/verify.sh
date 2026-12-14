@@ -1,11 +1,12 @@
 #!/usr/bin/env bash
 # C45 < 0.48926165 (ours). Quick mode (default, ~1 min with the cargo build): stored histograms, known answers, brute force of the lemma,
 # exact sum of the certified parts. --full (~1 h, one core, 45 MB download): re-evaluates the 400-unit bound.
-# Needs: python3 3.10+ (standard library), cargo (Rust), curl.
+# Needs: python3 3.10+ with numpy (step 3), cargo (Rust), curl.
 source "$(dirname "$0")/../../lib/common.sh"
 U=upstream/romanoff-c45
 need_upstream $U bd9add2d05a32980e1ed085638e56b77d14b97b8
 need python3 cargo curl
+python3 -c "import numpy" 2>/dev/null || { echo "missing: numpy (brute_profile.py)" >&2; exit 2; }
 W="$ROOT/work/45a-romanoff-upper"; mkdir -p "$W"
 C="$ROOT/$U"
 
@@ -22,7 +23,7 @@ PROFCONV="${CARGO_TARGET_DIR:-$W/target}/release/profconv"
 expect "profconv known answer 6.4/17" "$(python3 -I -c "import json;d=json.load(open('$W/check.txt'));print(d['S']>=d['want'] and d['S']-d['want']<1e-14)")" True
 
 echo "== 3. brute force of the exact-profile lemma (exact <= profile <= Jensen)"
-python3 -I "$C/profile/brute_profile.py" > "$W/brute.txt" 2>&1 || { tail -20 "$W/brute.txt"; exit 1; }
+python3 -I -B "$C/profile/brute_profile.py" > "$W/brute.txt" 2>&1 || { tail -20 "$W/brute.txt"; exit 1; }
 expect "brute force violations" "$(tail -1 "$W/brute.txt")" "violations 0"
 
 echo "== 4. the bound from the certified parts (exact rationals)"

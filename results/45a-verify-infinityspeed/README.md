@@ -28,6 +28,8 @@ sums exactly in rationals over the base histogram; `lemma2_brute.py` checks Lemm
 |---|---|---|
 | 35-prime base histogram (sha256 `faeb3840…c046`) | ours, 60-prime certificate | checked against its certificate; not regenerated |
 | Giraudin's Lemma 2 | [hexagon:2611.00570v1](https://hexagonmath.org/2611.00570v1) | brute force on small configurations |
+| our checker (`law.cpp`, `evalS.py`, `lemma2_brute.py`) and the cluster list `cl25.txt` | Zenodo `anc.zip`, sha256 `be73f20b…a871` | pinned; the control run reproduces the certified 60-prime value |
+| their atoms (output of their `romanoff.cpp 1000000 17`) | InfinitySpeed @ cdfbb47 | compared in the replays note only (S = 0.48935513004928224…), not by this script |
 
 ## Not covered
 

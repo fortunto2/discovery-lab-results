@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Kind** | record (ours) |
+| **Kind** | record (ours); Tao lists it as 0.48926165* (the asterisk is his mark, see his page) |
 | **Statement** | The upper density of A = {n odd : n = p + 2^k, p prime, k ≥ 0} satisfies d̄(A) ≤ S = 141020067608644857 / 2^58 = 0.4892616437291… < 0.48926165 |
 | **Margin** | 9.30e-5 below the previous best, A. LaVerdi's 0.48935468 [LaV2026] |
 | **Date** | 13 Dec 2026 |
@@ -15,7 +15,7 @@
 Erdős' covering-obstruction inequality over a 51-prime base (24-prime exact histogram, T₀ = 65520, 27 cluster
 primes) plus 17,792 averaged units: those of LaVerdi's certificate, our cluster {23, 89}, and his 9 base primes
 outside our 51 taken as fractional units. Giraudin's Lemma 2 averages every unit over its
-free shift (Jensen). Here, for a unit of order D with gcd(D, 4) > 1, the shift is kept exact mod 4 against the base
+free shift (Jensen). Here, for a unit of order D with g = gcd(D, 4) > 1 (so g = 2 or 4), the shift is kept exact mod g against the base
 survivors' law by r mod 4, which is far from uniform; averaging the residue class afterwards gives back Lemma 2, so
 the change never loses. The 400 units with the largest mod-4 contrast are used this way, the rest as Jensen atoms.
 The method, the argument that every merge only raises S, and the control runs are in the
@@ -29,7 +29,7 @@ results/45a-romanoff-upper/verify.sh          # ~30 s: 4 stored certificates, kn
 results/45a-romanoff-upper/verify.sh --full   # + ~1 h on one core: re-evaluate the 400-unit bound from the 45 MB cell file
 ```
 
-Needs python3 (standard library), cargo, curl. The cell file is fetched from the v1.2.0 release by URL and checked
+Needs python3 with numpy (the brute-force step), cargo, curl. The cell file is fetched from the v1.2.0 release by URL and checked
 against sha256 `022fa527…d224` before use.
 
 ## Inputs
@@ -41,7 +41,7 @@ against sha256 `022fa527…d224` before use.
 | the cluster {23, 89} and the 9 extra fractional units | ours | same unit construction, covered by the brute-force checks of the lemma; no second independent code |
 | Giraudin's Lemma 2 (averaging) | D. N. Giraudin, [hexagon:2611.00570v1](https://hexagonmath.org/2611.00570v1) | brute force against the definition on small configurations (`profile/brute_profile.py`, run by quick mode; `checks/laverdi-r8/brute.py`) |
 | the exact-profile refinement | ours | brute force, 60 cases, exact ≤ profile ≤ Jensen (quick mode); end-to-end small base (`profile/e2e_small.py`) |
-| log 2 | rational lower bound 2 Σ_{j<40} 1/((2j+1)·3^(2j+1)) | own code, exact |
+| log 2 | rational lower bound 2 Σ_{j<J} 1/((2j+1)·3^(2j+1)): J = 60 in the profile generator (`profile/units51.py`), J = 40 in the stored-certificate verifier | own code, exact |
 | the survivor law σ (`--sigma-cache`, sha256 `54344ed7…a155`) | ours | `profconv phist` stops unless it reproduces the 51-prime histogram mod 2^128 (rebuild steps in the original README) |
 
 ## Not covered
@@ -54,7 +54,7 @@ bound by the merge argument.
 
 0.489520050199154 (51 primes) → 0.489507858991149 (52) → 0.489481743486002 (54, [S2026], in Tao's table 1 Dec 2026)
 → 0.489439341500339 (60, [PR #551](https://github.com/teorth/optimizationproblems/pull/551), v1.1.0) → 0.48926165 (v1.2.0).
-Between v1.1.0 and v1.2.0 lower bounds were posted by D. N. Giraudin (0.489356157186869), InfinitySpeed
+Between v1.1.0 and v1.2.0 better upper bounds were posted by D. N. Giraudin (0.489356157186869), InfinitySpeed
 (0.489355130049283) and A. LaVerdi (0.48935468, in Tao's table on 7 Dec); see
 [45a-verify-infinityspeed](../45a-verify-infinityspeed/) and [45a-verify-laverdi](../45a-verify-laverdi/).
 

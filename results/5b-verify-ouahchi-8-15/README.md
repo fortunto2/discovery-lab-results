@@ -17,7 +17,7 @@ git submodule update --init --depth 1 upstream/erdos-757-sidon45
 results/5b-verify-ouahchi-8-15/verify.sh
 ```
 
-Needs git, curl, python3 and elan (Lean v4.37.0-rc2). The script copies the replay to `work/`, runs it against the
+Needs git, curl, python3, shasum and elan (Lean v4.37.0-rc2). The script copies the replay to `work/`, runs it against the
 pinned commit, and compares its verdict lines (timings removed) with the log published at v1.8.0.
 `PACKAGES=<dir>` reuses an existing Mathlib v4.37.0-rc2 `.lake/packages`. Rerun on 14 Dec 2026: all verdicts equal.
 
@@ -25,7 +25,7 @@ pinned commit, and compares its verdict lines (timings removed) with the log pub
 
 | input | source | how we checked it |
 |---|---|---|
-| the statement | Formal Conjectures `ErdosProblems/757.lean` @ `f606af16` | definitions compared after collapsing whitespace |
+| the statement | Formal Conjectures `ErdosProblems/757.lean` @ `f606af16` | `IsAdmissible` and `IsSidon` bodies compared after collapsing whitespace, against both `ErdosProblems/757.lean` and `FormalConjecturesForMathlib/Combinatorics/Basic.lean` |
 | Lean kernel, Mathlib | Lean v4.37.0-rc2, Mathlib `0c200c9b` | second kernel (`nanoda_bin`, Rust) on the 97 MB export |
 
 ## Not covered

@@ -3,14 +3,14 @@
 | | |
 |---|---|
 | **Kind** | independent verification. H. Turcotte was first: f(25) = 15 on 27 Oct 2026 (L023), f(27) = 16 via his certificate L016; Open Problems Lab also reported f(25) = 15 before us |
-| **Statement** | f(n) = the least size of a largest Sidon subset over all (4,5)-sets of n reals. f(25) = 15 and f(27) = 16, so no (4,5)-set with at most 27 points has Sidon ratio below 4/7 |
+| **Statement** | f(n) = the least size of a largest Sidon subset over all (4,5)-sets of n reals. f(25) = 15 and f(27) = 16. With the earlier exclusions for n ≤ 24 (v1.1.0; Turcotte first) and Henning–Yeo for n = 26, no (4,5)-set with at most 27 points has Sidon ratio below 4/7 |
 | **Date** | f(25): 4 Dec 2026 (v1.3.0); f(27): 6 Dec 2026 (v1.5.0) |
 | **Status on Tao's page** | [5b](https://teorth.github.io/optimizationproblems/constants/5b.html) cites these as [S2026b], [S2026c]: PRs [#557](https://github.com/teorth/optimizationproblems/pull/557), [#570](https://github.com/teorth/optimizationproblems/pull/570) (credit to Turcotte), both merged |
 | **Original** | [fortunto2/erdos-757-sidon45 @ v1.9.0](https://github.com/fortunto2/erdos-757-sidon45/tree/7339c782bf16837263c75c2bab241f63c5e56a5d) (`results/n25`, `results/n27`), submodule `upstream/erdos-757-sidon45` |
 | **DOI** | code [10.5281/zenodo.23494596](https://doi.org/10.5281/zenodo.23494596) (concept); preprint [10.5281/zenodo.25139833](https://doi.org/10.5281/zenodo.25139833), also [hexagon:2612.01492v1](https://hexagonmath.org/2612.01492v1) |
 
 A (4,5)-set is a set in which every 4 points determine at least 5 distinct differences. C_5b is the largest c such
-that every (4,5)-set of n reals has a Sidon subset of size c·n; Ma–Tang prove 9/17 ≤ C_5b ≤ 4/7, and Lean proofs since
+that every (4,5)-set of n reals has a Sidon subset of size at least c·n; Ma–Tang prove 9/17 ≤ C_5b ≤ 4/7, and Lean proofs since
 raised the lower bound to 8/15 (see [5b-verify-ouahchi-8-15](../5b-verify-ouahchi-8-15/)).
 
 ## What it is

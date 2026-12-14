@@ -18,10 +18,10 @@ git submodule update --init --depth 1 upstream/erdos-757-sidon45
 results/17a-verify-iqbal-ramsey/verify.sh    # ~2 h, most of it the author's pure-Python verifier
 ```
 
-Needs git, curl, python3, a C11 compiler and elan (Lean v4.32.1). The script copies the replay to `work/`, runs it
+Needs git, curl, python3, shasum, a C11 compiler and elan (Lean v4.32.1). The script copies the replay to `work/`, runs it
 against the pinned commit, and compares its 20 verdict lines (timings removed) with the log published at v1.9.0.
-This wrapper uses the same runner as the two 5b replays (both rerun on 14 Dec 2026, equal); the 17a replay itself was
-last run end to end on 13 Dec 2026 (published log).
+This wrapper uses the same runner as the two 5b replays (both rerun on 14 Dec 2026, equal); the 17a replay itself ran on 13 Dec 2026 as separate steps
+assembled into the published log (its first line says so); this wrapper has not yet run it in one pass.
 
 ## Inputs
 

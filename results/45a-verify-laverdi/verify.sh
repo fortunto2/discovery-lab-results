@@ -18,17 +18,17 @@ expect "base histogram sha256 (35-prime base of the 60-prime certificate)" "$(sh
 echo "== 2. own sieve, orders and unit laws (units.py), product of the laws (romconv, Rust)"
 CARGO_TARGET_DIR="${CARGO_TARGET_DIR:-$W/target}" cargo build -q --release --manifest-path "$K/romconv/Cargo.toml"
 ROMCONV="${CARGO_TARGET_DIR:-$W/target}/release/romconv"
-(cd "$W" && python3 -I "$K/units.py" cert_r8.json units.txt primes.txt > units.log 2>&1) || { tail -20 "$W/units.log"; exit 1; }
+(cd "$W" && python3 -I -B "$K/units.py" cert_r8.json units.txt primes.txt > units.log 2>&1) || { tail -20 "$W/units.log"; exit 1; }
 tail -3 "$W/units.log"
 "$ROMCONV" 17 < "$W/units.txt" > "$W/atoms17.txt"
 
 echo "== 3. exact rational sum over the base histogram"
-python3 -I "$K/evalS.py" "$W/hist60.txt" "$W/atoms17.txt" 0 "$W/primes.txt" | tee "$W/evalS.txt" | tail -3
+python3 -I -B "$K/evalS.py" "$W/hist60.txt" "$W/atoms17.txt" 0 "$W/primes.txt" | tee "$W/evalS.txt" | tail -3
 S=$(grep -oE '0\.489354[0-9]+' "$W/evalS.txt" | tail -1)
 expect "S (2^17 cells per octave, rounded up to 17 digits)" "$(python3 -I -c "from decimal import Decimal as D, ROUND_CEILING as C;print(D('$S').quantize(D('1e-17'),rounding=C))")" 0.48935465445623648
 expect "S below the claim 0.48935468" "$(python3 -c "from fractions import Fraction as F;print(F('$S')<F('0.48935468'))")" True
 
 echo "== 4. brute force of the averaging rules against the definition"
-python3 -I "$K/brute.py" > "$W/brute.txt"
+python3 -I -B "$K/brute.py" > "$W/brute.txt"
 expect "brute force" "$(tail -1 "$W/brute.txt")" "violations 0"
 finish
