@@ -29,8 +29,12 @@ results/45a-romanoff-upper/verify.sh          # ~30 s: 4 stored certificates, kn
 results/45a-romanoff-upper/verify.sh --full   # + ~1 h on one core: re-evaluate the 400-unit bound from the 45 MB cell file
 ```
 
-Needs python3 with numpy (the brute-force step), cargo, curl. The cell file is fetched from the v1.2.0 release by URL and checked
-against sha256 `022fa527…d224` before use.
+Needs python3 with numpy (the brute-force step), cargo, curl. The cell file is fetched from the v1.2.0 release by URL
+and checked against sha256 `022fa527…d224` before use.
+
+How it was computed: the cell file (18 jobs, 3,936 CPU-s) and the 400-unit evaluation (4,437 CPU-s, one job), about
+2.3 CPU-hours in all, ran on three machines of a home fleet coordinated by
+[superdupercomputer](https://github.com/fortunto2/superdupercomputer) (v0.1 series).
 
 ## Inputs
 
