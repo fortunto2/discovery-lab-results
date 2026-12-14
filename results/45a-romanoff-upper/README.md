@@ -33,7 +33,7 @@ Needs python3 with numpy (the brute-force step), cargo, curl. The cell file is f
 and checked against sha256 `022fa527…d224` before use.
 
 How it was computed: the cell file (18 jobs, 3,936 CPU-s) and the 400-unit evaluation (4,437 CPU-s, one job), about
-2.3 CPU-hours in all, ran on a pool of three commodity machines (20 cores: macOS and Linux)
+2.3 CPU-hours in all, ran on a pool of three commodity machines (20 cores: macOS and Linux machines)
 coordinated by [superdupercomputer](https://github.com/fortunto2/superdupercomputer) (v0.1 series); cost $0, all
 own machines.
 

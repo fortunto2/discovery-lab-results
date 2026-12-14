@@ -29,7 +29,8 @@ results/5b-erdos757-small-n/verify.sh    # ~2 min: witnesses, sha256 of the clas
 ```
 
 Needs python3, a C++17 compiler and uv. The enumerations themselves took about 8 h (n = 25) and 6 h for levels 24–27
-(n = 27) on rented Vast.ai cloud CPU boxes (64–80 threads), driven directly, before our pool existed; their commands and logs are in `results/n25/RESULTS.md` and
+(n = 27) on rented Vast.ai cloud CPU boxes (64 to 384 threads), driven directly, before our pool existed; about $26 of
+rented CPU in total for n = 25, its verification run and n = 27; their commands and logs are in `results/n25/RESULTS.md` and
 `results/n27/RESULTS.md` of the original.
 
 ## Inputs
