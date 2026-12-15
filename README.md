@@ -74,6 +74,8 @@ Bumping a submodule is a new version of the results that use it, noted in those 
 
 - Erdős #757 at small n: preprint [10.5281/zenodo.25139833](https://doi.org/10.5281/zenodo.25139833), [hexagon:2612.01492v1](https://hexagonmath.org/2612.01492v1); code [10.5281/zenodo.23494596](https://doi.org/10.5281/zenodo.23494596).
 - Romanoff's constant certificates: [10.5281/zenodo.24796676](https://doi.org/10.5281/zenodo.24796676).
+- Survey *Densities of primes plus sparse sequences*: [10.5281/zenodo.25238236](https://doi.org/10.5281/zenodo.25238236); its checks are [45a-romanoff-survey](results/45a-romanoff-survey/) at tag `45a-romanoff-survey-v1`.
+- Lean: [romanoff-profile-lean](https://github.com/fortunto2/romanoff-profile-lean) v1.1.0 ([10.5281/zenodo.25238125](https://doi.org/10.5281/zenodo.25238125)) and [pbk-profile-lean](https://github.com/fortunto2/pbk-profile-lean) v1.0.0 for the p + bᵏ note ([10.5281/zenodo.25238123](https://doi.org/10.5281/zenodo.25238123)).
 - Six independent replays of recent machine-assisted bounds (the verifications above): [10.5281/zenodo.25142023](https://doi.org/10.5281/zenodo.25142023) (all versions; v2 = 25156945).
 - `duper`, our open-source scheduler for splitting a computation across machines: [fortunto2/superdupercomputer](https://github.com/fortunto2/superdupercomputer), [10.5281/zenodo.25141248](https://doi.org/10.5281/zenodo.25141248).
 
