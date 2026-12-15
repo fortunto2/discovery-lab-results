@@ -10,6 +10,8 @@
 
 Run `./results/45a-romanoff-survey/verify.sh` from the results repository. Use Bash, Rust with Cargo, Python 3.10+ with SymPy and mpmath, curl, and sha256sum or shasum. Cargo uses checks/Cargo.lock. The first run downloads seven JSON files into the repository's work directory. A mismatch or failed assertion exits nonzero. A successful run ends with `== all checks passed`.
 
+Measured: fresh clone of tag `45a-romanoff-survey-v1` on one commodity Linux machine, 1.1 min (crates and JSON downloads included), peak 0.11 GB, PASS.
+
 ## Inputs
 
 * [ESP preprint](https://www.mathematik.uni-rostock.de/storages/uni-rostock/Alle_MNF/Mathematik/Struktur/Lehrstuehle/Algebra/papers/Rom6k.pdf), Table 1 and Theorem 2. The upper sums and analytic constants listed in [checks.md](checks.md) are trusted, unchecked.

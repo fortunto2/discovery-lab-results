@@ -30,7 +30,7 @@ checked by sha256 (the upstream repositories keep a few short extracts, each mar
 | page | problem | value | priority | what `verify.sh` runs | folder |
 |---|---|---|---|---|---|
 | [5b](https://teorth.github.io/optimizationproblems/constants/5b.html) | Erdős #757, Sidon subsets of (4,5)-sets | f(25) = 15, f(27) = 16 | H. Turcotte first for both; Open Problems Lab also before us for f(25) | ~2 min: witnesses and the exact realisability test of all 4,568 + 562 final classes (the last stage; the enumerations took hours on rented machines) | [5b-erdos757-small-n](results/5b-erdos757-small-n/) |
-| [45a](https://teorth.github.io/optimizationproblems/constants/45a.html) | Survey *Densities of primes plus sparse sequences*: finite checks of cited results and printed constants | period-24 lower bound 0.107888582032473464 from Elsholtz–Schlage-Puchta's eight upper sums; a prime witness for Sun's printed modulus; others in the check log | cited authors' results; no new endpoint on Tao's page | ~1-2 min: seven pinned manifests, Rust and Python checks of the catalogue rows | [45a-romanoff-survey](results/45a-romanoff-survey/) |
+| [45a](https://teorth.github.io/optimizationproblems/constants/45a.html) | Survey *Densities of primes plus sparse sequences*: finite checks of cited results and printed constants | period-24 lower bound 0.107888582032473464 from Elsholtz–Schlage-Puchta's eight upper sums; a prime witness for Sun's printed modulus; others in the check log | cited authors' results; no new endpoint on Tao's page | ~1 min, peak 0.11 GB: seven pinned manifests, Rust and Python checks of the catalogue rows | [45a-romanoff-survey](results/45a-romanoff-survey/) |
 
 ## Verifications of other people's results
 
