@@ -47,6 +47,8 @@ upper-bound columns in the paper after rounding up to eight decimal places.
 
 The romanoff-c45 project uses a pool of commodity machines coordinated by [superdupercomputer](https://github.com/fortunto2/superdupercomputer).
 
+Measured: fresh clone on one commodity machine, default mode, 35.1 min, peak 1.16 GB, PASS.
+
 ## Inputs
 
 By default, the verifier checks the SHA-256 hashes and moments of the five pinned v1.4.0
