@@ -16,8 +16,9 @@ checked by sha256 (the upstream repositories keep a few short extracts, each mar
 | page | problem | value | kind | what `verify.sh` runs | folder |
 |---|---|---|---|---|---|
 | [45a](https://teorth.github.io/optimizationproblems/constants/45a.html) | Romanoff's constant, upper density of {p + 2^k} | **C₄₅ < 0.48926165** | record, ours (in Tao's table as 0.48926165*, PR #785; the asterisk is Tao's mark) | quick (~1 min): stored certificates, known answer, brute force of the lemma, exact sum of the parts; `--full` (~1 h): re-evaluates the bound | [45a-romanoff-upper](results/45a-romanoff-upper/) |
-| [45a](https://teorth.github.io/optimizationproblems/constants/45a.html) | Romanoff's constant, Lean formalization of the reduction chain (single-prime units) | **0.4925** formally, weaker than the known 0.490941; the 0.48926165 evaluation is not formalized | ours; Palomar preflight PASS, not yet registered | ~10 min on Linux with `bwrap`: Lean build, source scan, axioms of all 472 project declarations, Comparator (con-ron, nanoda); elsewhere exits 3 (PARTIAL) | [45a-romanoff-profile-lean](results/45a-romanoff-profile-lean/) |
+| [45a](https://teorth.github.io/optimizationproblems/constants/45a.html) | Romanoff’s constant, single-prime reduction in [romanoff-profile-lean v1.1.1](https://github.com/fortunto2/romanoff-profile-lean/tree/v1.1.1) (single-file Challenge, Lean module system) | **0.4925** formally, weaker than the known 0.490941; the 0.48926165 evaluation is not formalized | Ours, Palomar submission pending. All versions [10.5281/zenodo.25238124](https://doi.org/10.5281/zenodo.25238124), v1.1.0 archive [10.5281/zenodo.25238125](https://doi.org/10.5281/zenodo.25238125) | Pinned at `6e2dc14`. ~10 min on Linux with `bwrap`: Lean build, source scan, axioms of all 472 project declarations, Comparator (con-ron, nanoda); elsewhere exits 3 (PARTIAL) | [45a-romanoff-profile-lean](results/45a-romanoff-profile-lean/) |
 | [45a](https://teorth.github.io/optimizationproblems/constants/45a.html) (variant) | Density of p + bᵏ, b = 3, 5, 6, 7, 10 | Upper densities are below **0.33318800, 0.37249070, 0.26222067, 0.28460728, 0.25680440**, respectively. Lower bounds unchanged. | ours, version 2 ([10.5281/zenodo.25206022](https://doi.org/10.5281/zenodo.25206022)), not listed on Tao's page | ~35 min, peak 1.16 GB, v1 certificates and v2 profile replay for all five bases (`--full` rebuilds the histograms) | [45a-pbk-bounds](results/45a-pbk-bounds/) |
+| [45a](https://teorth.github.io/optimizationproblems/constants/45a.html) (variant) | General-base profile theorems for p + bᵏ in Lean 4 | Theorem 1 (finite part), Theorem 2 and Lemma 3. Numerical density bounds are outside the proof. | Ours, Palomar submission pending. All versions [10.5281/zenodo.25238122](https://doi.org/10.5281/zenodo.25238122) | In the linked repository run `lake build` and `lake env lean Audit.lean` | [pbk-profile-lean v1.0.1](https://github.com/fortunto2/pbk-profile-lean/tree/v1.0.1) (upstream) |
 
 ## Our data
 
@@ -83,6 +84,54 @@ Bumping a submodule is a new version of the results that use it, noted in those 
 
 Found, checked and written with Claude (Anthropic) agents under Rustam Salavatov's direction. Every result here comes
 with a script a reader can run, and every input we did not compute is listed with how it was checked.
+
+<!-- related-works:start -->
+## Related works
+
+- Formally verified in Lean 4: [romanoff-profile-lean v1.1.1](https://github.com/fortunto2/romanoff-profile-lean/tree/v1.1.1), [doi:10.5281/zenodo.25238124](https://doi.org/10.5281/zenodo.25238124), Palomar submission pending — the single-prime reduction and the 0.4925 example. The 0.48926165 evaluation is outside the proof. [v1.1.0 archive](https://doi.org/10.5281/zenodo.25238125)
+- Formally verified in Lean 4: [pbk-profile-lean v1.0.1](https://github.com/fortunto2/pbk-profile-lean/tree/v1.0.1), [doi:10.5281/zenodo.25238122](https://doi.org/10.5281/zenodo.25238122), Palomar submission pending — the finite part of Theorem 1, Theorem 2 and Lemma 3 for general bases. Numerical density bounds are outside the proof. [v1.0.0 archive](https://doi.org/10.5281/zenodo.25238123)
+- Two-sided density certificates for five bases (v1.4.0) (release) — [DOI 10.5281/zenodo.25184684](https://doi.org/10.5281/zenodo.25184684) · [GitHub](https://github.com/fortunto2/romanoff-c45/releases/tag/v1.4.0)
+- Profile replay for the five general-base upper bounds (v1.5.0) (release) — [GitHub](https://github.com/fortunto2/romanoff-c45/releases/tag/v1.5.0)
+- 45a: Density bounds for p + bᵏ with b = 3, 5, 6, 7, 10 (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/45a-pbk-bounds)
+- Romanoff's constant: new upper and lower bounds and a rigorous enclosure of R_0 (paper) — [DOI 10.5281/zenodo.25206004](https://doi.org/10.5281/zenodo.25206004) · [Hexagon 2612.02030](https://hexagonmath.org/abs/2612.02030)
+- Romanoff’s constant and general-base density certificates (software) — [DOI 10.5281/zenodo.24796676](https://doi.org/10.5281/zenodo.24796676) · [GitHub](https://github.com/fortunto2/romanoff-c45)
+- Densities of primes plus sparse sequences: a survey of bounds and their computational evidence (paper) — [DOI 10.5281/zenodo.25238236](https://doi.org/10.5281/zenodo.25238236)
+- 45a · Romanoff survey arithmetic (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/45a-romanoff-survey-v1/results/45a-romanoff-survey)
+- SuperDuperComputer: a job pool for exact search on the computers a family already owns (tool) — [DOI 10.5281/zenodo.25141248](https://doi.org/10.5281/zenodo.25141248) · [GitHub](https://github.com/fortunto2/superdupercomputer)
+- Discovery Lab: verified results (tool) — [GitHub](https://github.com/fortunto2/discovery-lab-results)
+- Upper and lower bounds for the density of the integers p+b^k for b=3,5,6,7,10 (note) — [DOI 10.5281/zenodo.25206022](https://doi.org/10.5281/zenodo.25206022)
+- No 16-point (4,5)-set with Sidon number 9 and the fourteen-point classification (v1.0.0) (release) — [DOI 10.5281/zenodo.23494597](https://doi.org/10.5281/zenodo.23494597) · [GitHub](https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.0.0)
+- Independent checks through 24 points (v1.1.0) (release) — [GitHub](https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.1.0)
+- Independent generation of the final levels at 23 points (v1.2.0) (release) — [GitHub](https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.2.0)
+- Independent computation of f(25) = 15 (v1.3.0) (release) — [DOI 10.5281/zenodo.24819086](https://doi.org/10.5281/zenodo.24819086) · [GitHub](https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.3.0)
+- Partial check at n = 29, with credit corrected in v1.5.1 (v1.4.0) (release) — [DOI 10.5281/zenodo.24867218](https://doi.org/10.5281/zenodo.24867218) · [GitHub](https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.4.0)
+- Independent computation of f(27) = 16 (v1.5.0) (release) — [GitHub](https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.5.0)
+- 5b: Erdős #757 at small n: f(25) = 15 and f(27) = 16 (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/5b-erdos757-small-n)
+- Erdős #757: Sidon subsets of (4,5)-sets and independent proof checks (software) — [DOI 10.5281/zenodo.23494596](https://doi.org/10.5281/zenodo.23494596) · [GitHub](https://github.com/fortunto2/erdos-757-sidon45)
+- Six independent replays of recent machine-assisted bounds: Erdős #757, diagonal Ramsey and Romanoff’s constant (note) — [DOI 10.5281/zenodo.25156945](https://doi.org/10.5281/zenodo.25156945)
+- Connected sparse linear F7-free 3-graphs on at most 13 vertices with transversal numbers (dataset) — [DOI 10.5281/zenodo.25184124](https://doi.org/10.5281/zenodo.25184124)
+- J13 conjecture, eighteen tight examples and verifier (v1.6.0) (release) — [GitHub](https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.6.0)
+- Replay of Iqbal’s Lean proof of 7/13 (v1.7.0) (release) — [GitHub](https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.7.0)
+- 17a: independent replay of R. Iqbal's diagonal Ramsey bound C₁₇ ≤ 3.7589 (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/17a-verify-iqbal-ramsey)
+- 45a, lower side: replay of Tomar's and Giraudin's lower bounds for Romanoff's constant (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/45a-lower-verify-tomar-giraudin)
+- 45a: independent verification of InfinitySpeed's C₄₅ < 0.489355130049283 (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/45a-verify-infinityspeed)
+- 45a: independent verification of A. LaVerdi's C₄₅ < 0.48935468 (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/45a-verify-laverdi)
+- 5b: independent replay of R. Iqbal's Lean proof of C_5b ≥ 7/13 (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/5b-verify-iqbal-7-13)
+- 5b: independent replay of A. Ouahchi's Lean proof of C_5b ≥ 8/15 (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/5b-verify-ouahchi-8-15)
+- Small (4,5)-sets with few Sidon elements: an independent computer-assisted verification for n ≤ 27 and a partial check at n = 29 (Erdős Problem #757) (paper) — [DOI 10.5281/zenodo.25139833](https://doi.org/10.5281/zenodo.25139833) · [Hexagon 2612.01492](https://hexagonmath.org/abs/2612.01492)
+- Replay of Ouahchi’s Lean proof of 8/15 (v1.8.0) (release) — [GitHub](https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.8.0)
+- Replay of Iqbal’s diagonal Ramsey certificate (v1.9.0) (release) — [GitHub](https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.9.0)
+- 5b: Census of connected 3-graphs in class C with n ≤ 13 (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/5b-census-class-c)
+- SuperDuperComputer v0.1.0 (release) — [DOI 10.5281/zenodo.25141249](https://doi.org/10.5281/zenodo.25141249) · [GitHub](https://github.com/fortunto2/superdupercomputer/releases/tag/v0.1.0)
+- SuperDuperComputer: exact search on the computers a family already owns (note) — [DOI 10.5281/zenodo.25156977](https://doi.org/10.5281/zenodo.25156977)
+- 45a: Romanoff's constant, upper density of odd p + 2ᵏ in Lean (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/45a-romanoff-profile-lean)
+- Romanoff upper density below 0.48926165 (v1.2.0) (release) — [DOI 10.5281/zenodo.25157165](https://doi.org/10.5281/zenodo.25157165) · [GitHub](https://github.com/fortunto2/romanoff-c45/releases/tag/v1.2.0)
+- Romanoff upper density below 0.489481743486002 (v1.0.0) (release) — [GitHub](https://github.com/fortunto2/romanoff-c45/releases/tag/v1.0.0)
+- Romanoff upper bound with 60 primes (v1.1.0) (release) — [DOI 10.5281/zenodo.24860395](https://doi.org/10.5281/zenodo.24860395) · [GitHub](https://github.com/fortunto2/romanoff-c45/releases/tag/v1.1.0)
+- Romanoff lower density at least 0.11140885 and enclosure of R₀ (v1.3.0) (release) — [GitHub](https://github.com/fortunto2/romanoff-c45/releases/tag/v1.3.0)
+- 45a: Romanoff's constant, upper bound C₄₅ < 0.48926165 (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/45a-romanoff-upper)
+- 49a: Rust re-implementation and recheck of the Fultz verifier (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/49a-verify-fultz)
+<!-- related-works:end -->
 
 ## License and citation
 

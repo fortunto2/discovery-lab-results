@@ -24,3 +24,175 @@ repository-code: "https://github.com/fortunto2/discovery-lab-results"
 url: "https://teorth.github.io/optimizationproblems/"
 date-released: 2026-12-14
 version: 1.0.0
+references:
+  - type: article
+    title: 'Romanoff''s constant: new upper and lower bounds and a rigorous enclosure of R_0'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    doi: 10.5281/zenodo.25206004
+  - type: software
+    title: Romanoff upper density below 0.48926165 (v1.2.0)
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/romanoff-c45/releases/tag/v1.2.0
+    doi: 10.5281/zenodo.25157165
+  - type: report
+    title: Upper and lower bounds for the density of the integers p+b^k for b=3,5,6,7,10
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    doi: 10.5281/zenodo.25206022
+  - type: software
+    title: 'Upper density of the integers p + 2^k in Lean 4: the covering-obstruction bound, its shift model, and exact base-profile averaging'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/romanoff-profile-lean/tree/v1.1.1
+    version: v1.1.1
+    doi: 10.5281/zenodo.25238124
+  - type: software
+    title: '17a: independent replay of R. Iqbal''s diagonal Ramsey bound C₁₇ ≤ 3.7589'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/discovery-lab-results/tree/main/results/17a-verify-iqbal-ramsey
+  - type: software
+    title: '45a, lower side: replay of Tomar''s and Giraudin''s lower bounds for Romanoff''s constant'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/discovery-lab-results/tree/main/results/45a-lower-verify-tomar-giraudin
+  - type: software
+    title: '45a: Density bounds for p + bᵏ with b = 3, 5, 6, 7, 10'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/discovery-lab-results/tree/main/results/45a-pbk-bounds
+  - type: software
+    title: '45a: Romanoff''s constant, upper density of odd p + 2ᵏ in Lean'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/discovery-lab-results/tree/main/results/45a-romanoff-profile-lean
+  - type: software
+    title: 45a · Romanoff survey arithmetic
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/discovery-lab-results/tree/45a-romanoff-survey-v1/results/45a-romanoff-survey
+  - type: software
+    title: '45a: Romanoff''s constant, upper bound C₄₅ < 0.48926165'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/discovery-lab-results/tree/main/results/45a-romanoff-upper
+  - type: software
+    title: '45a: independent verification of InfinitySpeed''s C₄₅ < 0.489355130049283'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/discovery-lab-results/tree/main/results/45a-verify-infinityspeed
+  - type: software
+    title: '45a: independent verification of A. LaVerdi''s C₄₅ < 0.48935468'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/discovery-lab-results/tree/main/results/45a-verify-laverdi
+  - type: software
+    title: '49a: Rust re-implementation and recheck of the Fultz verifier'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/discovery-lab-results/tree/main/results/49a-verify-fultz
+  - type: software
+    title: '5b: Census of connected 3-graphs in class C with n ≤ 13'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/discovery-lab-results/tree/main/results/5b-census-class-c
+  - type: software
+    title: '5b: Erdős #757 at small n: f(25) = 15 and f(27) = 16'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/discovery-lab-results/tree/main/results/5b-erdos757-small-n
+  - type: software
+    title: '5b: independent replay of R. Iqbal''s Lean proof of C_5b ≥ 7/13'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/discovery-lab-results/tree/main/results/5b-verify-iqbal-7-13
+  - type: software
+    title: '5b: independent replay of A. Ouahchi''s Lean proof of C_5b ≥ 8/15'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/discovery-lab-results/tree/main/results/5b-verify-ouahchi-8-15
+  - type: software
+    title: 'SuperDuperComputer: a job pool for exact search on the computers a family already owns'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/superdupercomputer
+    doi: 10.5281/zenodo.25141248
+  - type: report
+    title: 'Six independent replays of recent machine-assisted bounds: Erdős #757, diagonal Ramsey and Romanoff’s constant'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    doi: 10.5281/zenodo.25156945
+  - type: article
+    title: 'Small (4,5)-sets with few Sidon elements: an independent computer-assisted verification for n ≤ 27 and a partial check at n = 29 (Erdős Problem #757)'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    doi: 10.5281/zenodo.25139833
+  - type: article
+    title: 'Densities of primes plus sparse sequences: a survey of bounds and their computational evidence'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    doi: 10.5281/zenodo.25238236
+  - type: data
+    title: Connected sparse linear F7-free 3-graphs on at most 13 vertices with transversal numbers
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    doi: 10.5281/zenodo.25184124
+  - type: software
+    title: Finite profile theorems for general-base Romanoff obstructions (Lean 4)
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/pbk-profile-lean/tree/v1.0.1
+    version: v1.0.1
+    doi: 10.5281/zenodo.25238122
+  - type: software
+    title: Romanoff’s constant and general-base density certificates
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/romanoff-c45
+    doi: 10.5281/zenodo.24796676
+  - type: software
+    title: 'Erdős #757: Sidon subsets of (4,5)-sets and independent proof checks'
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/erdos-757-sidon45
+    doi: 10.5281/zenodo.23494596
+  - type: software
+    title: Independent computation of f(25) = 15 (v1.3.0)
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.3.0
+    doi: 10.5281/zenodo.24819086
+  - type: software
+    title: Independent computation of f(27) = 16 (v1.5.0)
+    authors:
+    - family-names: Salavatov
+      given-names: Rustam
+    url: https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.5.0
