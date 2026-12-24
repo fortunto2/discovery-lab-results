@@ -55,6 +55,7 @@ Cite each result by its own DOI. For the six replays use [10.5281/zenodo.2514202
 - Romanoff upper density below 0.4892527 (v1.6.0) (release) — [DOI 10.5281/zenodo.25341235](https://doi.org/10.5281/zenodo.25341235) · [GitHub](https://github.com/fortunto2/romanoff-c45/releases/tag/v1.6.0)
 - Replay of Pan Arabica Systems’ Lean proof of 6/11 (v1.10.0) (release) — [DOI 10.5281/zenodo.25260762](https://doi.org/10.5281/zenodo.25260762) · [GitHub](https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.10.0)
 - 49a: Rust re-implementation and recheck of the Fultz verifier (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/49a-verify-fultz)
+- 96a: exact recomputation of six order-6 flag-algebra certificates (Xiang, Tiruviluamala, Wright, Sonny) (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/96a-verify-flag-certificates)
 - 5b: equality cases of Ouahchi's inequality 15τ ≤ 3n + 4m + 2c (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/5b-equality-ouahchi)
 <!-- related-works:end -->
 

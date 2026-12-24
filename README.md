@@ -49,6 +49,7 @@ was not covered.
 | 5b | C_5b ≥ 8/15, Lean (A. Ouahchi) | passes | same as above | [5b-verify-ouahchi-8-15](results/5b-verify-ouahchi-8-15/) |
 | [17a](https://teorth.github.io/optimizationproblems/constants/17a.html) | C₁₇ ≤ 3.7589, diagonal Ramsey (R. Iqbal) | passes, with a gap: Lean proves the reduction only; the instance rests on his C and Python exact verifiers | ~2 h: checksums, own endpoint, both verifiers, Lean build, `leanchecker` | [17a-verify-iqbal-ramsey](results/17a-verify-iqbal-ramsey/) |
 | [49a](https://teorth.github.io/optimizationproblems/constants/49a.html) | C₄₉ > 1.570435863839853* (M. Fultz, extending G. Du) | reproduced; independent recheck (port): shares the verifier's algorithm, so it shows agreement; brute-force cross-checks added | ~1 min: `cargo test` (cross-checks, controls, Du's and Fultz's blocks), then the exact rate check | [49a-verify-fultz](results/49a-verify-fultz/) |
+| [96a](https://teorth.github.io/optimizationproblems/constants/96a.html) | six flag-algebra bounds on the directed triangle constant, 0.3387 down to C₉₆ ≤ 0.338396 (C. Xiang, N. Tiruviluamala, D. Wright, Sonny) | finite computation passes for all six, conditional on the cited theorems and reductions | ~1 min: own enumeration and flag counts in exact arithmetic, six certificates, planted errors | [96a-verify-flag-certificates](results/96a-verify-flag-certificates/) |
 
 ## Run a check
 
@@ -140,6 +141,7 @@ with a script a reader can run, and every input we did not compute is listed wit
 - Romanoff upper density below 0.4892527 (v1.6.0) (release) — [DOI 10.5281/zenodo.25341235](https://doi.org/10.5281/zenodo.25341235) · [GitHub](https://github.com/fortunto2/romanoff-c45/releases/tag/v1.6.0)
 - Replay of Pan Arabica Systems’ Lean proof of 6/11 (v1.10.0) (release) — [DOI 10.5281/zenodo.25260762](https://doi.org/10.5281/zenodo.25260762) · [GitHub](https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.10.0)
 - 49a: Rust re-implementation and recheck of the Fultz verifier (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/49a-verify-fultz)
+- 96a: exact recomputation of six order-6 flag-algebra certificates (Xiang, Tiruviluamala, Wright, Sonny) (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/96a-verify-flag-certificates)
 - 5b: equality cases of Ouahchi's inequality 15τ ≤ 3n + 4m + 2c (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/5b-equality-ouahchi)
 <!-- related-works:end -->
 

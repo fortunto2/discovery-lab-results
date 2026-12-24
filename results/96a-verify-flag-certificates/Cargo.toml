@@ -1,0 +1,20 @@
+[package]
+name = "flagcheck"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Exact checker for order-six flag-algebra certificates of the directed triangle constant (96a)"
+publish = false
+
+[dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+flate2 = "1"
+num-bigint = "0.4"
+num-rational = "0.4"
+
+[profile.release]
+overflow-checks = true
+
+[workspace]
