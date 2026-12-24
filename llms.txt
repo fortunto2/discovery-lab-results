@@ -1,22 +1,23 @@
 # Discovery Lab collects verified results and independent replays for Tao’s optimization constants.
 Run the verify.sh in the chosen result folder.
-Cite each result by its own DOI. For the six replays use [10.5281/zenodo.25156945](https://doi.org/10.5281/zenodo.25156945).
+Cite each result by its own DOI. For the six replays use [10.5281/zenodo.25142023](https://doi.org/10.5281/zenodo.25142023), which opens the current version.
 
 <!-- related-works:start -->
 ## Related works
 
-- Formally verified in Lean 4: [romanoff-profile-lean v1.1.1](https://github.com/fortunto2/romanoff-profile-lean/tree/v1.1.1), [doi:10.5281/zenodo.25238124](https://doi.org/10.5281/zenodo.25238124), Palomar submission pending — the single-prime reduction and the 0.4925 example. The 0.48926165 evaluation is outside the proof. [v1.1.0 archive](https://doi.org/10.5281/zenodo.25238125)
-- Formally verified in Lean 4: [pbk-profile-lean v1.0.1](https://github.com/fortunto2/pbk-profile-lean/tree/v1.0.1), [doi:10.5281/zenodo.25238122](https://doi.org/10.5281/zenodo.25238122), Palomar submission pending — the finite part of Theorem 1, Theorem 2 and Lemma 3 for general bases. Numerical density bounds are outside the proof. [v1.0.0 archive](https://doi.org/10.5281/zenodo.25238123)
+- Formally verified in Lean 4: [romanoff-profile-lean 6e2dc14](https://github.com/fortunto2/romanoff-profile-lean/tree/6e2dc14), [doi:10.5281/zenodo.25238124](https://doi.org/10.5281/zenodo.25238124) — the single-prime reduction and the 0.4925 example. The 0.48926165 evaluation is outside the proof. [v1.1.0 archive](https://doi.org/10.5281/zenodo.25238125)
+- Formally verified in Lean 4: [pbk-profile-lean v1.0.2](https://github.com/fortunto2/pbk-profile-lean/tree/v1.0.2), [doi:10.5281/zenodo.25238122](https://doi.org/10.5281/zenodo.25238122) — the finite part of Theorem 1, Theorem 2 and Lemma 3 for general bases. Numerical density bounds are outside the proof. [v1.0.0 archive](https://doi.org/10.5281/zenodo.25238123)
 - Two-sided density certificates for five bases (v1.4.0) (release) — [DOI 10.5281/zenodo.25184684](https://doi.org/10.5281/zenodo.25184684) · [GitHub](https://github.com/fortunto2/romanoff-c45/releases/tag/v1.4.0)
 - Profile replay for the five general-base upper bounds (v1.5.0) (release) — [GitHub](https://github.com/fortunto2/romanoff-c45/releases/tag/v1.5.0)
 - 45a: Density bounds for p + bᵏ with b = 3, 5, 6, 7, 10 (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/45a-pbk-bounds)
-- Romanoff's constant: new upper and lower bounds and a rigorous enclosure of R_0 (paper) — [DOI 10.5281/zenodo.25206004](https://doi.org/10.5281/zenodo.25206004) · [Hexagon 2612.02030](https://hexagonmath.org/abs/2612.02030)
+- Romanoff's constant: new upper and lower bounds and a rigorous enclosure of R_0 (paper) — [DOI 10.5281/zenodo.25585027](https://doi.org/10.5281/zenodo.25585027) · [Hexagon 2612.02030](https://hexagonmath.org/abs/2612.02030)
 - Romanoff’s constant and general-base density certificates (software) — [DOI 10.5281/zenodo.24796676](https://doi.org/10.5281/zenodo.24796676) · [GitHub](https://github.com/fortunto2/romanoff-c45)
-- Densities of primes plus sparse sequences: a survey of bounds and their computational evidence (paper) — [DOI 10.5281/zenodo.25238236](https://doi.org/10.5281/zenodo.25238236)
+- Densities of primes plus sparse sequences: a survey of bounds and their computational evidence (paper) — [DOI 10.5281/zenodo.25585035](https://doi.org/10.5281/zenodo.25585035) · [Hexagon 2612.02376](https://hexagonmath.org/abs/2612.02376)
 - 45a · Romanoff survey arithmetic (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/45a-romanoff-survey-v1/results/45a-romanoff-survey)
 - SuperDuperComputer: a job pool for exact search on the computers a family already owns (tool) — [DOI 10.5281/zenodo.25141248](https://doi.org/10.5281/zenodo.25141248) · [GitHub](https://github.com/fortunto2/superdupercomputer)
 - Discovery Lab: verified results (tool) — [GitHub](https://github.com/fortunto2/discovery-lab-results)
-- Upper and lower bounds for the density of the integers p+b^k for b=3,5,6,7,10 (note) — [DOI 10.5281/zenodo.25206022](https://doi.org/10.5281/zenodo.25206022)
+- Testing mathematical checkers with paired critics and auditing the inputs that replays inherit (paper) — [DOI 10.5281/zenodo.25585049](https://doi.org/10.5281/zenodo.25585049)
+- Upper and lower bounds for the density of the integers p+b^k for b=3,5,6,7,10 (note) — [DOI 10.5281/zenodo.25585028](https://doi.org/10.5281/zenodo.25585028)
 - No 16-point (4,5)-set with Sidon number 9 and the fourteen-point classification (v1.0.0) (release) — [DOI 10.5281/zenodo.23494597](https://doi.org/10.5281/zenodo.23494597) · [GitHub](https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.0.0)
 - Independent checks through 24 points (v1.1.0) (release) — [GitHub](https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.1.0)
 - Independent generation of the final levels at 23 points (v1.2.0) (release) — [GitHub](https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.2.0)
@@ -25,7 +26,7 @@ Cite each result by its own DOI. For the six replays use [10.5281/zenodo.2515694
 - Independent computation of f(27) = 16 (v1.5.0) (release) — [GitHub](https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.5.0)
 - 5b: Erdős #757 at small n: f(25) = 15 and f(27) = 16 (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/5b-erdos757-small-n)
 - Erdős #757: Sidon subsets of (4,5)-sets and independent proof checks (software) — [DOI 10.5281/zenodo.23494596](https://doi.org/10.5281/zenodo.23494596) · [GitHub](https://github.com/fortunto2/erdos-757-sidon45)
-- Six independent replays of recent machine-assisted bounds: Erdős #757, diagonal Ramsey and Romanoff’s constant (note) — [DOI 10.5281/zenodo.25156945](https://doi.org/10.5281/zenodo.25156945)
+- Six independent replays of recent machine-assisted bounds: Erdős #757, diagonal Ramsey and Romanoff’s constant (note) — [DOI 10.5281/zenodo.25585052](https://doi.org/10.5281/zenodo.25585052)
 - Connected sparse linear F7-free 3-graphs on at most 13 vertices with transversal numbers (dataset) — [DOI 10.5281/zenodo.25184124](https://doi.org/10.5281/zenodo.25184124)
 - J13 conjecture, eighteen tight examples and verifier (v1.6.0) (release) — [GitHub](https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.6.0)
 - Replay of Iqbal’s Lean proof of 7/13 (v1.7.0) (release) — [GitHub](https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.7.0)
@@ -39,15 +40,22 @@ Cite each result by its own DOI. For the six replays use [10.5281/zenodo.2515694
 - Replay of Ouahchi’s Lean proof of 8/15 (v1.8.0) (release) — [GitHub](https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.8.0)
 - Replay of Iqbal’s diagonal Ramsey certificate (v1.9.0) (release) — [GitHub](https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.9.0)
 - 5b: Census of connected 3-graphs in class C with n ≤ 13 (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/5b-census-class-c)
+- A census of connected sparse linear F7-free 3-graphs on at most 13 vertices, with transversal numbers (note) — [DOI 10.5281/zenodo.25585038](https://doi.org/10.5281/zenodo.25585038) · [Hexagon 2612.04017](https://hexagonmath.org/abs/2612.04017)
+- Equality cases of Ouahchi's transversal inequality for linear F7-free 3-graphs (note) — [DOI 10.5281/zenodo.25585020](https://doi.org/10.5281/zenodo.25585020)
 - SuperDuperComputer v0.1.0 (release) — [DOI 10.5281/zenodo.25141249](https://doi.org/10.5281/zenodo.25141249) · [GitHub](https://github.com/fortunto2/superdupercomputer/releases/tag/v0.1.0)
 - SuperDuperComputer: exact search on the computers a family already owns (note) — [DOI 10.5281/zenodo.25156977](https://doi.org/10.5281/zenodo.25156977)
+- 45a: Romanoff's constant, upper bound C₄₅ < 0.4892527 (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/45a-romanoff-phase)
 - 45a: Romanoff's constant, upper density of odd p + 2ᵏ in Lean (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/45a-romanoff-profile-lean)
 - Romanoff upper density below 0.48926165 (v1.2.0) (release) — [DOI 10.5281/zenodo.25157165](https://doi.org/10.5281/zenodo.25157165) · [GitHub](https://github.com/fortunto2/romanoff-c45/releases/tag/v1.2.0)
+- Romanoff's constant C45: new bounds and a false estimate (video) — [YouTube](https://www.youtube.com/watch?v=W39G-GkPUgY)
 - Romanoff upper density below 0.489481743486002 (v1.0.0) (release) — [GitHub](https://github.com/fortunto2/romanoff-c45/releases/tag/v1.0.0)
 - Romanoff upper bound with 60 primes (v1.1.0) (release) — [DOI 10.5281/zenodo.24860395](https://doi.org/10.5281/zenodo.24860395) · [GitHub](https://github.com/fortunto2/romanoff-c45/releases/tag/v1.1.0)
 - Romanoff lower density at least 0.11140885 and enclosure of R₀ (v1.3.0) (release) — [GitHub](https://github.com/fortunto2/romanoff-c45/releases/tag/v1.3.0)
 - 45a: Romanoff's constant, upper bound C₄₅ < 0.48926165 (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/45a-romanoff-upper)
+- Romanoff upper density below 0.4892527 (v1.6.0) (release) — [DOI 10.5281/zenodo.25341235](https://doi.org/10.5281/zenodo.25341235) · [GitHub](https://github.com/fortunto2/romanoff-c45/releases/tag/v1.6.0)
+- Replay of Pan Arabica Systems’ Lean proof of 6/11 (v1.10.0) (release) — [DOI 10.5281/zenodo.25260762](https://doi.org/10.5281/zenodo.25260762) · [GitHub](https://github.com/fortunto2/erdos-757-sidon45/releases/tag/v1.10.0)
 - 49a: Rust re-implementation and recheck of the Fultz verifier (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/49a-verify-fultz)
+- 5b: equality cases of Ouahchi's inequality 15τ ≤ 3n + 4m + 2c (verification) — [GitHub](https://github.com/fortunto2/discovery-lab-results/tree/main/results/5b-equality-ouahchi)
 <!-- related-works:end -->
 
 ## Discovery Lab results
@@ -77,5 +85,5 @@ Cite each result by its own DOI. For the six replays use [10.5281/zenodo.2515694
 
 - [Romanoff certificates](https://doi.org/10.5281/zenodo.24796676)
 - [Erdős #757 preprint](https://doi.org/10.5281/zenodo.25139833) · [Hexagon version](https://hexagonmath.org/2612.01492v1) · [Code](https://doi.org/10.5281/zenodo.23494596)
-- [Six independent replays](https://doi.org/10.5281/zenodo.25142023) and [version 2](https://doi.org/10.5281/zenodo.25156945)
+- [Six independent replays](https://doi.org/10.5281/zenodo.25142023) (all versions) and [version 4](https://doi.org/10.5281/zenodo.25585052)
 - [SuperDuperComputer](https://doi.org/10.5281/zenodo.25141248)

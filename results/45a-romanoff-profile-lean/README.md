@@ -6,7 +6,7 @@
 | **Statement** | Let A(N) count odd positive integers n ≤ N of the form p + 2ᵏ, with p prime and k ≥ 0. For every ε > 0, eventually A(N) ≤ (0.4925 + ε)·N. |
 | **Scope** | The main result is the kernel-checked reduction chain for single-prime units. The example gives **0.4925**, weaker than the Habsieger–Roblot upper bound of **0.490941**. |
 | **Date** | 14 Dec 2026 |
-| **Status** | [Palomar preflight PASS](https://github.com/fortunto2/romanoff-profile-lean/actions/runs/49212776874), not yet registered on Palomar. |
+| **Status** | [Palomar preflight PASS](https://github.com/fortunto2/romanoff-profile-lean/actions/runs/49212776874), registered in Palomar 18 Dec 2026 at `6e2dc14` (PALOMAR-2026-12-18-000102). |
 | **Original** | [fortunto2/romanoff-profile-lean @ 6e2dc14](https://github.com/fortunto2/romanoff-profile-lean/tree/6e2dc14d5293a89937a07edcdb4d43b9bf9073e2), submodule `upstream/romanoff-profile-lean` (Apache-2.0) |
 
 ## What Lean proves

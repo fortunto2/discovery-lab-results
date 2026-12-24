@@ -30,7 +30,7 @@ references:
     authors:
     - family-names: Salavatov
       given-names: Rustam
-    doi: 10.5281/zenodo.25206004
+    doi: 10.5281/zenodo.25585027
   - type: software
     title: Romanoff upper density below 0.48926165 (v1.2.0)
     authors:
@@ -43,7 +43,7 @@ references:
     authors:
     - family-names: Salavatov
       given-names: Rustam
-    doi: 10.5281/zenodo.25206022
+    doi: 10.5281/zenodo.25585028
   - type: software
     title: 'Upper density of the integers p + 2^k in Lean 4: the covering-obstruction bound, its shift model, and exact base-profile averaging'
     authors:
@@ -142,7 +142,7 @@ references:
     authors:
     - family-names: Salavatov
       given-names: Rustam
-    doi: 10.5281/zenodo.25156945
+    doi: 10.5281/zenodo.25585052
   - type: article
     title: 'Small (4,5)-sets with few Sidon elements: an independent computer-assisted verification for n ≤ 27 and a partial check at n = 29 (Erdős Problem #757)'
     authors:
@@ -154,7 +154,7 @@ references:
     authors:
     - family-names: Salavatov
       given-names: Rustam
-    doi: 10.5281/zenodo.25238236
+    doi: 10.5281/zenodo.25585035
   - type: data
     title: Connected sparse linear F7-free 3-graphs on at most 13 vertices with transversal numbers
     authors:
